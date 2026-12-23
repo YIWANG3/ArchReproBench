@@ -54,8 +54,8 @@ for r in catalog:
         public[name]=p['sha256']
         allowed.add(name)
         if i=='03':allowed.add('demo/probe-03/'+p['file'])
-need(len(public)==len(set(public.values()))==81 and len(blocked)==9,'Reference counts')
-need({r['id'] for r in catalog if not all(p['bundled'] for p in r['photos'])}=={'16','17','21'},'Pending rooms')
+need(len(public)==len(set(public.values()))==66 and len(blocked)==6,'Reference counts')
+need({r['id'] for r in catalog if not all(p['bundled'] for p in r['photos'])}=={'17','21'},'Pending rooms')
 need(set(index)==allowed,sorted(set(index)^allowed))
 need(read('demo/probe-03/JUDGE.md')==read('judges/03.md'),'Wrong demo prompt')
 for name in sorted(allowed):
@@ -74,4 +74,4 @@ for name in sorted(allowed):
                 target=(root/name).parent/href.strip('<>').split('#')[0]
                 need(target.resolve().relative_to(root).as_posix() in allowed,(name,href))
     need(not re.search(rb'gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|sk-[a-zA-Z0-9_-]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----',b),name)
-print(f'Index verified: {len(allowed)} paths. {len(public)} attributed references, {len(blocked)} omitted, 30 starter scenes. No restricted hashes or local home paths detected.')
+print(f'Index verified: {len(allowed)} paths. {len(public)} attributed references, {len(blocked)} omitted, 24 starter scenes. No restricted hashes or local home paths detected.')

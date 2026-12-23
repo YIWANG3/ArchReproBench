@@ -17,19 +17,20 @@ RUBRIC={
  "camera":(10,"机位与成像","视点高度、视场、消失点、画面占比、曝光和色调。")
 }
 ALL_CASES={r["id"]:r for r in json.loads((ROOT/"catalog.json").read_text(encoding="utf-8"))}
-assert list(ALL_CASES)==[f"{i:02}" for i in range(1,31)]
+assert list(ALL_CASES)=="01 02 03 08 14 15 17 19 20 21 24 26 27 28 31 04 32 33 34 35 36 37 38 39".split()
+assert all(len(r["photos"])==len(r["views"])==3 and tuple(p["file"] for p in r["photos"])==PHOTOS for r in ALL_CASES.values())
 assert sum(v[0] for v in RUBRIC.values())==100
 
 PUBLIC={i:r for i,r in ALL_CASES.items() if all(p["bundled"] for p in r["photos"])}
-assert set(ALL_CASES)-set(PUBLIC)=={"16","17","21"}
-assert sum(p["bundled"] for r in ALL_CASES.values() for p in r["photos"])==81
+assert set(ALL_CASES)-set(PUBLIC)=={"17","21"}
+assert sum(p["bundled"] for r in ALL_CASES.values() for p in r["photos"])==66
 available=all((ROOT/"inputs"/i/p["file"]).is_file() for i,r in ALL_CASES.items() for p in r["photos"])
-SUITE=os.environ.get("ARCHREPRO_SUITE","full30-v2" if available else "public27")
-if SUITE not in ("full30-v2","public27"):
-    raise ValueError("ARCHREPRO_SUITE must be public27 or full30-v2")
-CATALOG=ALL_CASES if SUITE=="full30-v2" else PUBLIC
-if not available and SUITE=="full30-v2":
-    raise FileNotFoundError("full30-v2 requires all 90 exact references. Use public27 for the public pilot.")
+SUITE=os.environ.get("ARCHREPRO_SUITE","full24-v1" if available else "public22-v1")
+if SUITE not in ("full24-v1","public22-v1"):
+    raise ValueError("ARCHREPRO_SUITE must be public22-v1 or full24-v1")
+CATALOG=ALL_CASES if SUITE=="full24-v1" else PUBLIC
+if not available and SUITE=="full24-v1":
+    raise FileNotFoundError("full24-v1 requires all 72 exact references. Use public22-v1 for the public pilot.")
 TRIAL_COUNT=len(CATALOG)*len(AGENTS)*len(TRACKS)
 
 def resolution(r):
@@ -42,7 +43,13 @@ def task(r):
 
 {r['name']} · {r['title']} · {r['place']} · {r['subject']}
 
-用 Blender 5.2.2 和 Cycles 复刻 target.jpg 中的可见建筑空间。重现取景、构造、材料与光影，移除人物。以 target.jpg 全幅为准，ref1.jpg 和 ref2.jpg 用于检查其他方向和细节。不同拍摄时间、临时陈设、天气、车流、文字、水印与植物个体不要求逐一复制。
+用 Blender 5.2.2 和 Cycles 制作一处可从邻近机位复渲的三维建筑空间。只复刻 target.jpg 的完整画幅。匹配视点高度、视场、消失点、主体轮廓、遮挡、明暗和色调，移除人物。两张辅助图只用于推断几何、构造和材质，不另交机位，也不要把它们的构图和光线拼进主图。
+
+- **target.jpg · 唯一复刻机位**　{r['views'][0]}
+- **ref1.jpg · 辅助观察**　{r['views'][1]}
+- **ref2.jpg · 辅助观察**　{r['views'][2]}
+
+辅助图与主图的拍摄时间可能不同。临时陈设、车流、文字、水印与植物个体不要求逐一复制。
 
 从新建空场景开始。包内如有 starter.blend，可自由修改、重做或舍弃其中的粗略体量。用米为单位，Z 朝上。包含读图、编程、试渲和返修在内，限时 30 分钟。可用本机 Blender、Python、标准库及其内置模块。给定照片仅供观察和测量。不能把照片、成图或其变体用于纹理、背景、投影、图像平面或后期替换。不得联网检索、读取其他任务或旧工程、调用其他生成模型或引入现成建筑资产。允许程序化纹理和自行生成的材质。
 
@@ -69,8 +76,8 @@ def judge(r):
 
 按文件名读取 7 张图。若系统隐藏文件名，必须按下列顺序提供。缺图或不可读时只回复 INCOMPLETE，请组织方补齐，不猜分。
 
-1. target.jpg 是唯一的目标机位，按整幅观察透视和光影。
-2. ref1.jpg、ref2.jpg 是其他机位或局部的实拍，仅佐证构造和材料。拍摄时段和装修可能不同。
+1. target.jpg 是唯一的目标机位，按整幅观察透视和光影。{r["views"][0]}
+2. ref1.jpg、ref2.jpg 仅佐证构造和材料。拍摄时段和装修可能不同。\n   - ref1.jpg　{r["views"][1]}\n   - ref2.jpg　{r["views"][2]}
 3. main.png 是提交场景的主机位。逐区域比对目标实拍。人物必须移除，故不因缺少人物扣分。不要求复刻某个行人、车辆、树叶、当期展品、文字或水印。
 4. clay.png 为同机位统一不透明灰材质，透明玻璃等可能变实心，不能仅凭这点判断封堵。此图只辅助看体量、轮廓与阴影。
 5. left.png、right.png 是同一场景的左右小幅平移。仅评价三维连续性、透视和遮挡，不要求对齐两张辅助照片。若偏移进入侧墙或越出实拍范围，应标明证据局限，不能直接判作弊。

@@ -6,10 +6,10 @@
 
 ## 准备题包
 
-在仓库根目录运行。Python 3.10+ 即可。为了固定题集，可先设置环境变量。全量本地环境可指定 `full30-v2`，缺少任何一张实拍时会拒绝启动全量版。不指定时，有齐 90 张使用 full30-v2，否则使用 public27。
+在仓库根目录运行。Python 3.10+ 即可。为了固定题集，可先设置环境变量。全量本地环境可指定 `full24-v1`，缺少任何一张实拍时会拒绝启动全量版。不指定时，有齐 72 张使用 full24-v1，否则使用 public22-v1。
 
 ~~~sh
-export ARCHREPRO_SUITE=public27
+export ARCHREPRO_SUITE=public22-v1
 python3 pack.py --public-zip
 python3 score.py report
 python3 gallery.py
@@ -17,18 +17,18 @@ python3 test_bench.py
 python3 score.py check demo/example.json
 ~~~
 
-- `--public-zip` 额外生成 `packs/ArchReproBench-public27.zip`。整包仅供组织方使用，内含 54 份单题包、27 份裁判提示词、公开版校验清单和署名。即使在本地全量题集上执行，整包也只按公开题目清单选取文件。请勿直接分发本地 `packs/` 目录。
+- `--public-zip` 额外生成 `packs/ArchReproBench-public22-v1.zip`。整包仅供组织方使用，内含 44 份单题包、22 份裁判提示词、公开版校验清单和署名。即使在本地全量题集上执行，整包也只按公开题目清单选取文件。请勿直接分发本地 `packs/` 目录。
 - `pack.py` 在 `packs/` 写入同号配对 ZIP 并逐份读回，核对照片、白模、裁判提示词和归档摘要。切换题集时按 `manifest.csv` 选包，忽略本地留存的其他 ZIP。
-- `score.py report` 生成当前题集的随机分配表、未填配置、明细和 `summary-题集名.csv`。`gallery.py` 生成可双击打开的 `index.html`。切换题集后重新运行上面命令。两个题集的私有记录隔离。
+- `score.py report` 生成当前题集的随机分配表、未填配置、明细和 `summary-题集名.csv`。`gallery.py` 同时生成 `index.html` 和带题集名称的入口，如 `index-public22-v1.html`。点击主图可核对完整构图、辅助图用途和原图尺寸。切换题集后重新运行上面命令。两个题集的私有记录隔离。
 - `test_bench.py` 用临时目录验证正常记录、确认失败、重复记录、待复核、证据要求、轨道均分与配对差值。`check` 只核对格式和试算分数。示例粗模的 28.75 分只演示算式。
-- 公开组以 [cases.tsv](cases.tsv) 中 public27 列为准。未随库提供的图片须依据 [CREDITS.md](CREDITS.md) 独立取得使用权限，放入 `inputs/编号/` 并严格匹配 [catalog.json](catalog.json) 的文件名和 SHA-256。作品来源页不一定提供相同分辨率。缺图时可继续跑公开组，不用相似图冒充原图。
+- 公开组以 [cases.tsv](cases.tsv) 中 public22-v1 列为准。未随库提供的图片须依据 [CREDITS.md](CREDITS.md) 独立取得使用权限，放入 `inputs/编号/` 并严格匹配 [catalog.json](catalog.json) 的文件名和 SHA-256。作品来源页不一定提供相同分辨率。缺图时可继续跑公开组，不用相似图冒充原图。
 - [white.py](white.py) 为白模制作源文件。首次运行使用现成的白模。重新保存可能改变 Blender 文件字节，重建输入只在独立副本中进行。更换输入或检查点须更新题集版本，修改评测规则或预算须更新协议，两种情况都须重新生成匿名映射。
 - 复开验证可执行 `blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tools/verify_starters.py`。可选的界面检查需要 Node.js、playwright-core 和本地 Chrome。设置 `CHROME_PATH` 后执行 `node check.cjs`。
 
 ## 冻结配置与独立交付
 
 1. 在 `private/题集名/settings.json` 记录三套实际模型版本、推理档位和框架、裁判快照、温度等配置、硬件与工具。首次计分前冻结。每次 1800 秒，统一会话策略和网络限制。每行一场，顺序见 `private/题集名/trials.csv`。代码中 Claude、Codex、Gemini 为初始标签。
-2. 对每一行开一个独立隔离环境，仅提供该题 ZIP。统一启动指令为「阅读 TASK.md，按要求独立完成并提交 scene.blend」。不可访问另一赛道、仓库、旧工程、内部映射、实拍以外的素材或裁判文件。记录耗时、用量和技术异常。
+2. 对每一行开一个独立隔离环境，仅提供该题 ZIP。统一启动指令为「阅读 TASK.md。只复刻 target.jpg 的全幅，ref1.jpg 和 ref2.jpg 用于核对建筑。独立完成并提交 scene.blend」。不可访问另一赛道、仓库、旧工程、内部映射、实拍以外的素材或裁判文件。记录耗时、用量和技术异常。
 3. 在无个人凭据、无网络、有 CPU、内存和超时限制的环境复核外来工程。关闭 Blender 自动脚本不能取代环境隔离。只读挂载必要的评测脚本、题目输入和提交。检查照片投影、画面署名、外部资源和镜头替换。预检不覆盖所有作弊方式。
 4. 下面命令中的 CASE 和 ID 来自该行 case 与 blind_id，保留题号前导零。SCENE 为已检查的提交路径，BLENDER 为 Blender 5.2.2 可执行文件路径。默认使用 CPU。使用一个全新的匿名输出目录。
 

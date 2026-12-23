@@ -8,5 +8,6 @@ def build():
     from score import evaluate
     data=dict(suite=SUITE,total=TRIAL_COUNT,cases=list(CATALOG.values()),rubric=RUBRIC,summary=summary,demo=demo,points=evaluate(demo))
     page=(ROOT/'view.html.in').read_text(encoding='utf-8').replace("__BENCH__",json.dumps(data,ensure_ascii=False).replace('<','\\u003c'))
-    (ROOT/'index.html').write_text(page,encoding='utf-8')
+    for name in ('index.html',f'index-{SUITE}.html'):
+        (ROOT/name).write_text(page,encoding='utf-8')
 if __name__=='__main__':build()

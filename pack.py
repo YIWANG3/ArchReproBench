@@ -34,8 +34,8 @@ def public_bundle(header,rows):
         "manifest.csv":encoded(manifest.getvalue()),
         "CREDITS.md":encoded("\n".join(credits(r) for r in PUBLIC.values())),
         "README.md":encoded(
-            "# ArchReproBench · public27\n\n"
-            "27 座建筑，每题提供从零建模和白模起步两份 ZIP。仅将分配到的一份 ZIP 提供给参测者。"
+            "# ArchReproBench · public22-v1\n\n"
+            "22 座建筑，每题提供从零建模和白模起步两份 ZIP。只复刻 target.jpg 的完整取景，另外两张仅供观察。仅将分配到的一份 ZIP 提供给参测者。"
             "judges 文件夹和 manifest.csv 留给组织方。每张实拍的来源和使用条件见 CREDITS.md。\n\n"
             "Give each participant only their assigned ZIP. Keep the judge prompts and "
             "the SHA-256 manifest with the organizer. See CREDITS.md for individual photo terms.\n\n"
@@ -48,7 +48,7 @@ def public_bundle(header,rows):
         assert digest(task_zip)==sha and digest(prompt)==judge_sha
         files["packs/"+name]=task_zip
         files["judges/"+i+".md"]=prompt
-    out=ROOT/"packs"/"ArchReproBench-public27.zip"
+    out=ROOT/"packs"/"ArchReproBench-public22-v1.zip"
     write(out,archive(files))
     with zipfile.ZipFile(out) as z:
         assert z.namelist()==list(files) and all(z.read(n)==b for n,b in files.items())
@@ -58,11 +58,11 @@ def build(bundle=False):
     seen=set()
     rows=[]
     credits_all=["# Reference photographs / 实拍来源与许可\n\nPhotos remain under their individual terms. Links identify the creators and source pages. Bundled copies are unchanged source renditions, including renditions supplied by Wikimedia Commons and Flickr. These terms apply to the individual photographs. The three demo references repeat case 03.\n"]
-    cases=["# 30 cases / 建筑目录\n","**●** 标出公开版的 27 题，每题附三张实拍。[署名与许可](CREDITS.md)逐图列出。16、17 和 21 保留原定内景，开放许可实拍待补。全部 30 题均提供可编辑的起步白模，预览仅示意体量。\n","| ID | 建筑与主机位 | 实拍 | 起步体量 | 材料 |","| --- | --- | --- | --- | --- |"]
+    cases=["# 24 cases / 建筑目录\n","只复刻 target.jpg 的全幅。辅图仅用于看结构与材质。**●** 标出公开版的 22 题，每题附三张实拍。[署名与许可](CREDITS.md)逐图列出。17 和 21 保留原定内景，开放许可实拍待补。全部 24 题均提供可编辑的起步白模，预览仅示意体量。\n","| ID | 建筑与主机位 | 实拍 | 起步体量 | 材料 |","| --- | --- | --- | --- | --- |"]
     table=io.StringIO()
     tsv=csv.writer(table,delimiter="\t",lineterminator="\n")
     fields=("id","name","title","place","frame","subject")
-    tsv.writerow([*fields,"bundled_photos","public27","checks"])
+    tsv.writerow([*fields,"bundled_photos","public22-v1","target_view","ref1_guide","ref2_guide","checks"])
     for i,r in ALL_CASES.items():
         credits_all.append(credits(r))
         write(ROOT/'judges'/(i+'.md'),encoded(judge(r)))
@@ -71,10 +71,10 @@ def build(bundle=False):
         p=r["photos"][0]
         href=f"inputs/{i}/target.jpg" if p["bundled"] else p["page"]
         count=sum(p["bundled"] for p in r["photos"])
-        tsv.writerow([*(r[k] for k in fields),count,int(i in PUBLIC)," | ".join(r["checks"])])
+        tsv.writerow([*(r[k] for k in fields),count,int(i in PUBLIC),*r["views"]," | ".join(r["checks"])])
         refs=" · ".join(f"[辅{j}](inputs/{i}/{q['file']})" for j,q in enumerate(r["photos"][1:],1) if q['bundled'])
-        links=f"[主图](<{href}>) · {refs}" if refs else f"[来源](<{href}>) · 待授权"
-        cases.append(f"| {i} {marker} | **{r['title']}**<br>{r['name']} · {r['frame']}<br>{r['subject']} | {links}<br>{count}/3 | [![{i}](previews/{i}.jpg)](inputs/{i}/starter.blend) | [任务](tasks/{i}.md) · [白模](inputs/{i}/starter.blend) · [裁判](judges/{i}.md) |")
+        links=f"[复刻主图](<{href}>) · {refs}" if refs else f"[来源](<{href}>) · 待授权"
+        cases.append(f"| {i} {marker} | **{r['title']}**<br>{r['name']} · {r['frame']}<br>{r['views'][0]} | {links}<br>{count}/3 | [![{i}](previews/{i}.jpg)](inputs/{i}/starter.blend) | [任务](tasks/{i}.md) · [白模](inputs/{i}/starter.blend) · [裁判](judges/{i}.md) |")
     write(ROOT/'cases.tsv',encoded(table.getvalue()))
     write(ROOT/'CASES.md',encoded("\n".join(cases)+"\n"))
     for i,r in ALL_CASES.items():
@@ -128,5 +128,5 @@ def build(bundle=False):
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--public-zip",action="store_true",help="Also package the 27 public cases into one organizer archive")
+    parser.add_argument("--public-zip",action="store_true",help="Also package the 22 public cases into one organizer archive")
     build(parser.parse_args().public_zip)

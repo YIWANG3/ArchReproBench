@@ -15,6 +15,10 @@ class BenchTests(unittest.TestCase):
         for i,r in CATALOG.items():
             self.assertEqual(len(r['photos']),3)
             self.assertEqual(len(r['checks']),3)
+            self.assertEqual(len(set(r['views'])),3)
+            self.assertIn('唯一复刻机位',task(r))
+            for note in r['views']:
+                self.assertTrue(note.strip() and note in task(r) and note in judge(r))
             self.assertTrue((ROOT/'previews'/(i+'.jpg')).is_file())
             pair=[]
             for t in TRACKS:
@@ -32,7 +36,7 @@ class BenchTests(unittest.TestCase):
                 self.assertNotIn(h,seen)
                 seen.add(h)
         self.assertEqual(len(seen),3*len(CATALOG))
-        self.assertEqual(len(ALL_CASES),30)
+        self.assertEqual(len(ALL_CASES),24)
         for i,r in ALL_CASES.items():
             self.assertEqual((ROOT/'tasks'/(i+'.md')).read_text(),task(r))
             self.assertEqual((ROOT/'judges'/(i+'.md')).read_text(),judge(r))
@@ -42,11 +46,11 @@ class BenchTests(unittest.TestCase):
                     self.assertEqual(score.sha(ROOT/'inputs'/i/p['file']),p['sha256'])
 
     def test_public_export(self):
-        # Use all 60 manifest rows even when only public photos are installed.
+        # Use all 48 manifest rows even when only public photos are installed.
         import pack
         with (ROOT/'release.csv').open(encoding='utf-8',newline='') as f:
             header,*rows=csv.reader(f)
-        self.assertEqual(set(ALL_CASES)-set(PUBLIC),{'16','17','21'})
+        self.assertEqual(set(ALL_CASES)-set(PUBLIC),{'17','21'})
         with tempfile.TemporaryDirectory() as tmp,contextlib.redirect_stdout(io.StringIO()):
             dst=Path(tmp)
             (dst/'packs').mkdir()
@@ -54,17 +58,17 @@ class BenchTests(unittest.TestCase):
                 for t in TRACKS:
                     name=f'{i}-{t}.zip'
                     (dst/'packs'/name).symlink_to(ROOT/'packs'/name)
-            (dst/'packs'/'16-white.zip').write_bytes(b'private')
+            (dst/'packs'/'17-white.zip').write_bytes(b'private')
             with patch.object(pack,'ROOT',dst):
                 pack.public_bundle(header,rows)
-            with zipfile.ZipFile(dst/'packs'/'ArchReproBench-public27.zip') as z:
+            with zipfile.ZipFile(dst/'packs'/'ArchReproBench-public22-v1.zip') as z:
                 names={'README.md','manifest.csv','CREDITS.md'}
                 names.update('judges/'+i+'.md' for i in PUBLIC)
                 names.update(f'packs/{i}-{t}.zip' for i in PUBLIC for t in TRACKS)
                 self.assertEqual(set(z.namelist()),names)
                 report=list(csv.reader(io.StringIO(z.read('manifest.csv').decode())))
                 self.assertEqual(report,[header]+[r for r in rows if r[0] in PUBLIC])
-                self.assertEqual(len(report)-1,54)
+                self.assertEqual(len(report)-1,44)
                 for i,_,_,name,h,_,jh in report[1:]:
                     self.assertEqual(digest(z.read('packs/'+name)),h)
                     self.assertEqual(digest(z.read('judges/'+i+'.md')),jh)

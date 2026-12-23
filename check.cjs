@@ -3,7 +3,7 @@ const {pathToFileURL,fileURLToPath}=require('node:url')
 const {chromium}=require('playwright-core')
 const gallery=pathToFileURL(path.resolve(__dirname,'index.html')).href
 const catalog=JSON.parse(fs.readFileSync(path.resolve(__dirname,'catalog.json'),'utf8'))
-const subset=process.env.ARCHREPRO_SUITE==='public27'||(!process.env.ARCHREPRO_SUITE&&!catalog.every(r=>r.photos.every(p=>fs.existsSync(path.join(__dirname,'inputs',r.id,p.file)))))
+const subset=process.env.ARCHREPRO_SUITE==='public22-v1'||(!process.env.ARCHREPRO_SUITE&&!catalog.every(r=>r.photos.every(p=>fs.existsSync(path.join(__dirname,'inputs',r.id,p.file)))))
 const active=catalog.filter(r=>!subset||r.photos.every(p=>p.bundled))
 fs.mkdirSync(path.join(__dirname,'work'),{recursive:true})
 const errors=[]
@@ -41,8 +41,9 @@ async function main(){
        assert.equal(await pg.locator('#open').getAttribute('href'),src)
        const dims=await img.evaluate(async i=>{await i.decode();return [i.naturalWidth,i.naturalHeight]})
        assert.deepEqual(dims,j===3?[480,320]:r.photos[j].px)
+       if(j!==3)assert((await pg.locator('#description').textContent()).includes(r.views[j]))
        if(j!==3)assert.equal(await pg.locator('#source').getAttribute('href'),r.photos[j].page)
-       if(id==='21'&&!j)await pg.screenshot({path:path.join(__dirname,'work/case.jpg'),quality:89})
+       if(id==='34'&&!j)await pg.screenshot({path:path.join(__dirname,'work/case.jpg'),quality:89})
      }
      for(let track of ['white','scratch'])assert.equal(await pg.locator('#'+track).getAttribute('href'),'packs/'+id+'-'+track+'.zip')
      assert.equal(await pg.locator('#prompt').getAttribute('href'),'judges/'+id+'.md')

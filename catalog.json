@@ -5,7 +5,7 @@
     "title": "Caja Granada",
     "place": "格拉纳达",
     "frame": "外景",
-    "subject": "方形石材格网与入口基座",
+    "subject": "方格深窗与水平窗带相接的转角",
     "checks": [
       "正立面方格与侧面水平窗带的区别及转角对位",
       "深窗内缘厚度、层数与玻璃退距",
@@ -15,26 +15,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          651
+          3372,
+          2248
         ],
-        "sha256": "086f1f5b6795e0a1bb5b7f72eb82bd1f456469907079b3fe71ae1924ed69f505",
-        "author": "Zarateman",
-        "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Sede_Central_de_Caja_Granada_3.jpg",
-        "license": "CC0",
-        "terms": [
-          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-        ],
-        "bundled": true,
-        "title": "Granada - Sede Central de Caja Granada 3"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "7ef51ff42b827d9df7ac131cb00345fc6b71d57efeac86de563c7559ed65f07b",
+        "sha256": "3e24fb44da90ec024db46cf9a44c55468acfb7b2396c7af952d5c3b25427e4db",
         "author": "Anual",
         "page": "https://commons.wikimedia.org/wiki/File:Edificio_CajaGranada.jpg",
         "license": "CC BY 3.0",
@@ -45,12 +29,12 @@
         "title": "Edificio CajaGranada"
       },
       {
-        "file": "ref2.jpg",
+        "file": "ref1.jpg",
         "px": [
-          1280,
-          960
+          2048,
+          1536
         ],
-        "sha256": "e720a3410c7a178a3684172d3ccc80f2e26aa4310501293938b19210fa5aff78",
+        "sha256": "087fe44f533884f492bd4637f3d952206832e011454eb76524334eb49ba9ccdb",
         "author": "Zarateman",
         "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Sede_Central_de_Caja_Granada_5.jpg",
         "license": "CC0",
@@ -59,7 +43,28 @@
         ],
         "bundled": true,
         "title": "Granada - Sede Central de Caja Granada 5"
+      },
+      {
+        "file": "ref2.jpg",
+        "px": [
+          2044,
+          1040
+        ],
+        "sha256": "c71528899a644b58a08675312c33051012d8cf4aa6a9d2dc977b11c97f82ab2d",
+        "author": "Zarateman",
+        "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Sede_Central_de_Caja_Granada_3.jpg",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        ],
+        "bundled": true,
+        "title": "Granada - Sede Central de Caja Granada 3"
       }
+    ],
+    "views": [
+      "转角处同时看见正面深格窗与侧面的水平窗带，保留两面的明暗差。",
+      "从相反一侧确认条窗的退距和实墙宽度。",
+      "隔街看整体尺度、基座标高和场地关系。"
     ]
   },
   {
@@ -76,53 +81,58 @@
     ],
     "photos": [
       {
-        "file": "target.jpg",
-        "px": [
-          1024,
-          683
-        ],
-        "sha256": "79d8ce4565181d2ff94655e5a4bc69b9d0463db3c6b5ca7589d7203efdfe8786",
         "author": "Jean-Pierre Dalbéra",
+        "title": "La façade sud de Notre-Dame du Haut (Ronchamp)",
         "page": "https://www.flickr.com/photos/dalbera/28935542392/",
         "license": "CC BY 2.0",
         "terms": [
           "https://creativecommons.org/licenses/by/2.0/"
         ],
         "bundled": true,
-        "title": "La façade sud de Notre-Dame du Haut (Ronchamp)"
+        "px": [
+          1024,
+          683
+        ],
+        "sha256": "79d8ce4565181d2ff94655e5a4bc69b9d0463db3c6b5ca7589d7203efdfe8786",
+        "file": "target.jpg"
       },
       {
-        "file": "ref1.jpg",
-        "px": [
-          683,
-          1024
-        ],
-        "sha256": "e8d98245a7f62715611330bc83dffee335c8305519738e4b262c1607cffd7cf7",
-        "author": "Jean-Pierre Dalbéra",
-        "page": "https://www.flickr.com/photos/dalbera/28424579394/",
+        "author": "Rob Deutscher",
+        "title": "Chapel of Notre Dame du Haut_Ronchamp Exterior 2",
+        "page": "https://www.flickr.com/photos/bobarc/7978165817/",
         "license": "CC BY 2.0",
         "terms": [
           "https://creativecommons.org/licenses/by/2.0/"
         ],
         "bundled": true,
-        "title": "La porte sud de Notre-Dame du Haut (Ronchamp)"
+        "px": [
+          1023,
+          687
+        ],
+        "sha256": "0a841ae18c0ee0f09c80cf568c8fde1e3a41b4e9e8795405f948fcad983684ab",
+        "file": "ref1.jpg"
       },
       {
-        "file": "ref2.jpg",
-        "px": [
-          1024,
-          683
-        ],
-        "sha256": "06d98c9fc6c3fe306259c75cfe6f23c85bc0c5049ecbb99f28d5e68447c57cc0",
         "author": "Jean-Pierre Dalbéra",
+        "title": "Puits de lumière ouest de Notre-Dame du Haut (Ronchamp)",
         "page": "https://www.flickr.com/photos/dalbera/28939890222/",
         "license": "CC BY 2.0",
         "terms": [
           "https://creativecommons.org/licenses/by/2.0/"
         ],
         "bundled": true,
-        "title": "Puits de lumière ouest de Notre-Dame du Haut (Ronchamp)"
+        "px": [
+          1024,
+          683
+        ],
+        "sha256": "06d98c9fc6c3fe306259c75cfe6f23c85bc0c5049ecbb99f28d5e68447c57cc0",
+        "file": "ref2.jpg"
       }
+    ],
+    "views": [
+      "从草坡仰看南墙，左侧采光塔压住低檐，右侧屋盖向天空挑起。",
+      "绕到室外祭坛看屋盖反曲和厚薄变化。",
+      "近看采光塔顶的内凹、粗抹灰与檐口。"
     ]
   },
   {
@@ -141,10 +151,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          853
+          1600,
+          1066
         ],
-        "sha256": "07e20dee2e3de02486faf0b72f05763b664577088533bc039ff7b3c5bc76e9d4",
+        "sha256": "0dbbe2dde45b52abbea162002748b3b4cfa7a1c523e48647c6b13515df9da47c",
         "page": "https://commons.wikimedia.org/wiki/File:Salk_Institute_courtyard_looking_west_to_the_Pacific.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Salk_Institute_courtyard_looking_west_to_the_Pacific.jpg/1280px-Salk_Institute_courtyard_looking_west_to_the_Pacific.jpg",
         "author": "Travis Zhang (Qi Zhang)",
@@ -157,10 +167,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          960
+          5152,
+          3864
         ],
-        "sha256": "e59ce2b767795389da67d1b52916c8c7f2cc1fc33c024986df4e624a7e12d14a",
+        "sha256": "4aab763da3871def824c7299ec296cf6cd887b5327ff3f1296628d5550f70f5a",
         "page": "https://commons.wikimedia.org/wiki/File:2019_Salk_Institute_fountain_and_north_building.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/2019_Salk_Institute_fountain_and_north_building.jpg/1280px-2019_Salk_Institute_fountain_and_north_building.jpg",
         "author": "Beyond My Ken",
@@ -173,10 +183,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          890
+          5152,
+          3581
         ],
-        "sha256": "20a750310234b4f5c310c03c8d9f560967f47952d3f906d2fa6c87e17987b684",
+        "sha256": "6e92a85c0ecb98303f69c988349a93c41f9b9a1ca3f338731b626b92cc44ab4d",
         "page": "https://commons.wikimedia.org/wiki/File:2019_Salk_Institute_from_west_plaza_level.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/2019_Salk_Institute_from_west_plaza_level.jpg/1280px-2019_Salk_Institute_from_west_plaza_level.jpg",
         "author": "Beyond My Ken",
@@ -186,258 +196,11 @@
         ],
         "bundled": true
       }
-    ]
-  },
-  {
-    "id": "04",
-    "name": "金贝尔美术馆康馆",
-    "title": "Kimbell Art Museum",
-    "place": "沃思堡",
-    "frame": "室内",
-    "subject": "拱顶展厅与反光翼",
-    "checks": [
-      "拱壳曲率与跨间节奏",
-      "天光槽和反光翼间的空隙",
-      "拱面受光梯度与展墙顶部收口"
     ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "fec95eccf4afecd0d4f3dff6c2af157826f7ae68e8cae6709262658a54ba6066",
-        "page": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_interior_01.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Kimbell_Art_Museum_interior_01.jpg/1280px-Kimbell_Art_Museum_interior_01.jpg",
-        "author": "Joe Mabel",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          956
-        ],
-        "sha256": "d9dd4f76a2622562b83d57022be3ed4dcca86828de4bcbc67aad20dc40c83b3b",
-        "page": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_vault_and_light_reflector.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kimbell_Art_Museum_vault_and_light_reflector.jpg/1280px-Kimbell_Art_Museum_vault_and_light_reflector.jpg",
-        "author": "grabadonut",
-        "license": "CC BY-SA 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/2.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          1707
-        ],
-        "sha256": "dad5a60518c8830f974de7cd3267ce575f237cba5481731d6ddd46dc0d5040bc",
-        "page": "https://commons.wikimedia.org/wiki/File:DFWKimbell_Interior.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/DFWKimbell_Interior.jpg/1280px-DFWKimbell_Interior.jpg",
-        "author": "Bubulina26",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true
-      }
-    ]
-  },
-  {
-    "id": "05",
-    "name": "布雷根茨美术馆",
-    "title": "Kunsthaus Bregenz",
-    "place": "布雷根茨",
-    "frame": "外景",
-    "subject": "双层玻璃外皮",
-    "checks": [
-      "半透明玻璃外皮在转角和屋顶的轮廓",
-      "外片上下搭接和支件的间距与投影",
-      "楼层暗带在玻璃后的可见度和首层退进"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          960
-        ],
-        "sha256": "87d75427a33ddb0d57e05e2db4bfab37486e9ed948bcf55de4b471293fcd953a",
-        "author": "Böhringer Friedrich",
-        "page": "https://commons.wikimedia.org/wiki/File:Kornmarktstra%C3%9Fe_3_Kunsthaus,_3.JPG",
-        "license": "CC BY 3.0 at",
-        "terms": [
-          "https://creativecommons.org/licenses/by/3.0/at/deed.en"
-        ],
-        "bundled": true,
-        "title": "Kornmarktstraße 3 Kunsthaus, 3"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          857
-        ],
-        "sha256": "58cf24653643dd26b804bb996fe64a44ce0dde093147523b4aae39f4f263eff0",
-        "author": "Jjuergensen",
-        "page": "https://commons.wikimedia.org/wiki/File:Kunsthaus_bregenz.jpg",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true,
-        "title": "Kunsthaus bregenz"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          960,
-          1280
-        ],
-        "sha256": "f31a69384bc1f465c6ae17d22e0952968977559a534cba68681af13365ebdcd3",
-        "author": "User:Fb78",
-        "page": "https://commons.wikimedia.org/wiki/File:Kunsthaus_Bregenz_01.jpg",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true,
-        "title": "Kunsthaus Bregenz 01"
-      }
-    ]
-  },
-  {
-    "id": "06",
-    "name": "宁波博物馆",
-    "title": "Ningbo History Museum",
-    "place": "宁波",
-    "frame": "外景",
-    "subject": "斜裂外墙与入口",
-    "checks": [
-      "天际线的斜向切口与入口上方的虚实关系",
-      "横向深入口、大小窗洞与两侧墙体转折",
-      "瓦爿墙与混凝土的斜向分界和表面尺度"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          960
-        ],
-        "sha256": "cabd36b517abe08b45f363bce9aa4620c1dcf8ba1d15781d9715290e9a1011c7",
-        "author": "钉钉",
-        "page": "https://commons.wikimedia.org/wiki/File:Ningbo_Museum.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "Ningbo Museum"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "00f0b8c41dac562ec062e71c5b782f524b4001ec78110cd2cd0683882326a733",
-        "author": "xiquinhosilva",
-        "page": "https://commons.wikimedia.org/wiki/File:Ningbo_Museum_-_87234923675.jpg",
-        "license": "CC BY 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/4.0"
-        ],
-        "bundled": true,
-        "title": "Ningbo Museum - 87234923675"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          960
-        ],
-        "sha256": "bf74446841a3db75638437d1f9e76b34548cfde52922d7f467ad7ebad47bd6e2",
-        "author": "User:CatOnMars",
-        "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%81%E6%B3%A2%E5%8D%9A%E7%89%A9%E9%A6%86%E5%85%A5%E5%8F%A3.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "宁波博物馆入口"
-      }
-    ]
-  },
-  {
-    "id": "07",
-    "name": "瓦尔斯温泉浴场",
-    "title": "Therme Vals",
-    "place": "瓦尔斯",
-    "frame": "外景",
-    "subject": "山坡中嵌入的石墙与深窗",
-    "checks": [
-      "嵌入山坡的体量和屋顶线",
-      "深窗边缘及开间差别",
-      "片石厚度、错缝及阴影"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "69ffecd905b2dd87d6709cf304ffcb172a98a57794d3c13a039e963b91d2d4af",
-        "page": "https://commons.wikimedia.org/wiki/File:Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20040530.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20040530.jpg/1280px-Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20040530.jpg",
-        "author": "p2cl",
-        "license": "CC BY-SA 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/2.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          1182
-        ],
-        "sha256": "82b22a83fce5375fb578f00dd6965a180e10665908dcc0b100d89088a5198d84",
-        "page": "https://commons.wikimedia.org/wiki/File:Brutarchitekt_Therme_Vals.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Brutarchitekt_Therme_Vals.jpg/1280px-Brutarchitekt_Therme_Vals.jpg",
-        "author": "Brutarchitekt",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          850
-        ],
-        "sha256": "f2b314deca8a472d9c786b0a51c5763623aae84f8211aaaf2f5e28babccf04a4",
-        "page": "https://commons.wikimedia.org/wiki/File:Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20100824.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20100824.jpg/1280px-Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20100824.jpg",
-        "author": "Micha L. Rieser",
-        "license": "Attribution",
-        "terms": [
-          "https://commons.wikimedia.org/wiki/File:Therme_Vals_wall_structure,_Vals,_Graub%C3%BCnden,_Switzerland_-_20100824.jpg#Licensing"
-        ],
-        "bundled": true
-      }
+    "views": [
+      "正对太平洋，前景水渠、两翼的收束线和海平线在远端交会。",
+      "斜看混凝土挑板、木窗盒与下层水池。",
+      "反向看院落开间、铺地与两翼重复节奏。"
     ]
   },
   {
@@ -456,10 +219,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          853
+          3000,
+          1999
         ],
-        "sha256": "f07c22d2e5c480032b33a8062fa6760457a0129557e47564df06a1cbd795e2f6",
+        "sha256": "d47918a0da05b67d28b4eb94b5865fd4103631d8e30aa16990c9abc618f2c028",
         "author": "Javier Callejas / EstudioACB",
         "page": "https://commons.wikimedia.org/wiki/File:Museo_de_Andaluc%C3%ADa_Fot%C3%B3grafo-_Javier_Callejas.jpg",
         "license": "CC BY-SA 3.0",
@@ -472,10 +235,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          857
+          3872,
+          2592
         ],
-        "sha256": "cbb0f6e22ad48e8e3cdb108b1dedf88eec5f920ff497d0858813c2ccfe9d8d72",
+        "sha256": "858e958638f2caaaed971de984766ab7e047fe7a34c469d3d7159bdff1a9d0e2",
         "page": "https://commons.wikimedia.org/wiki/File:Museo_memoria_andalucia_001.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Museo_memoria_andalucia_001.jpg/1280px-Museo_memoria_andalucia_001.jpg",
         "author": "Anual",
@@ -501,323 +264,11 @@
         "bundled": true,
         "title": "Sede de CAJAGRANADA Fundación"
       }
-    ]
-  },
-  {
-    "id": "09",
-    "name": "拉图雷特修道院",
-    "title": "Sainte-Marie de La Tourette",
-    "place": "埃沃",
-    "frame": "外景",
-    "subject": "架空的横向修道院",
-    "checks": [
-      "横向主体两端实墙与坡地上架空部分的比例",
-      "上方小开间和下方长窗的节奏差异",
-      "不等距竖梃、彩色窗格与混凝土窗间墙深度"
     ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1024,
-          768
-        ],
-        "sha256": "c450c1eb4633a8b5ea26c9fc167c42430e5a9953b746e516dfd7944fcc1ce1b7",
-        "author": "Esther Westerveld",
-        "page": "https://www.flickr.com/photos/westher/29192644710/",
-        "license": "CC BY 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/2.0/"
-        ],
-        "bundled": true,
-        "title": "Couvent Sainte-Marie de La Tourette (Le Corbusier) - Éveux"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1024,
-          683
-        ],
-        "sha256": "0225af1f07e758ad84eee619cfe8fbee43c4c306514b59132b34c2c88f2f82e1",
-        "author": "Fred Romero",
-        "page": "https://www.flickr.com/photos/129231073%40N06/27093205254/",
-        "license": "CC BY 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/2.0/"
-        ],
-        "bundled": true,
-        "title": "Eveux - Couvent de La Tourette"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          841
-        ],
-        "sha256": "af588b8b73eb9b6471e206bb6b2d289c2d6ff1dea8e1284863e21c6baeca1491",
-        "author": "Peter Christian Riemann",
-        "page": "https://commons.wikimedia.org/wiki/File:Sainte-Marie_de_la_Tourette,_Untergeschoss._2.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "Sainte-Marie de la Tourette, Untergeschoss. 2"
-      }
-    ]
-  },
-  {
-    "id": "10",
-    "name": "科伦巴博物馆",
-    "title": "Kolumba",
-    "place": "科隆",
-    "frame": "外景",
-    "subject": "遗址上的砖砌体量",
-    "checks": [
-      "转角高体量与两侧退台、上部大窗的位置",
-      "透空砖带沿转角的高度、孔隙与阴影",
-      "新砌砖墙与底部历史墙段及拱洞的交接"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          1246
-        ],
-        "sha256": "faf53c68352130c1593cac5f779cda0394f574069e1a33a1f62eb2df1efc0b18",
-        "author": "Gunnar Klack",
-        "page": "https://commons.wikimedia.org/wiki/File:2025-12-04-Kolumba-Koeln.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "2025-12-04-Kolumba-Koeln"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          628
-        ],
-        "sha256": "72b962a385c01184e99d2077c503d40a36bb3cac18d29eb0503061a23195ebd9",
-        "author": "Hpschaefer",
-        "page": "https://commons.wikimedia.org/wiki/File:Koeln_museum_kolumba_dischhaus.jpg",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true,
-        "title": "Koeln museum kolumba dischhaus"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          901
-        ],
-        "sha256": "46713e4a43a37ccd53d415993ae49da0a9d01a9cb0078954fa5e02bda7587127",
-        "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
-        "page": "https://commons.wikimedia.org/wiki/File:L.-Fritz-Gruber-Platz-2390.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "L.-Fritz-Gruber-Platz-2390"
-      }
-    ]
-  },
-  {
-    "id": "11",
-    "name": "圣玛利亚教堂",
-    "title": "Igreja de Santa Maria",
-    "place": "马尔库-迪卡纳韦泽斯",
-    "frame": "外景",
-    "subject": "双塔入口与白墙",
-    "checks": [
-      "正面两侧高墙宽度和塔顶开口的朝向",
-      "中间深门洞、后退墙面与底部台阶的遮挡",
-      "白墙表面纹理、石材勒脚和斜向阴影"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          1422
-        ],
-        "sha256": "37d3cf9a1e0313de3184c70ce450954fd2c615c575670b4279b0f8f2af1a0e78",
-        "author": "Pedro Ribeiro Simões from Lisboa, Portugal",
-        "page": "https://commons.wikimedia.org/wiki/File:Marco_Canavezes%27_Church_-_Alvaro_Siza_Vieira_(1933)_(197037227).jpg",
-        "license": "CC BY 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/2.0"
-        ],
-        "src": "https://arquitecturaenblanco.com/wp-content/uploads/2025/12/jvs-20241118-igreja-de-santa-maria-de-marco-de-canaveses-08-1536x1536.jpg",
-        "bundled": true,
-        "title": "Marco Canavezes' Church - Alvaro Siza Vieira (1933) (197037227)"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          947
-        ],
-        "sha256": "9767b4be44cb74cb70786df62dd51e8df95ed8196d9048bf0e38b02908f78761",
-        "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-        "page": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Marco_de_Canaveses_-_Portugal_(110409662).jpg",
-        "license": "CC BY-SA 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/2.0"
-        ],
-        "bundled": true,
-        "title": "Igreja Matriz de Marco de Canaveses - Portugal (110409662)"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          1707
-        ],
-        "sha256": "04457c4136c985bfeeabd066d83f9cbe2ded5c3626d2d0e280158406d5a58384",
-        "author": "Pedro from Maia (Porto), Portugal",
-        "page": "https://commons.wikimedia.org/wiki/File:True_colours_(3582223521).jpg",
-        "license": "CC BY 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/2.0"
-        ],
-        "src": "https://arquitecturaenblanco.com/wp-content/uploads/2025/12/jvs-20241118-igreja-de-santa-maria-de-marco-de-canaveses-49-1536x1024.jpg",
-        "bundled": true,
-        "title": "True colours (3582223521)"
-      }
-    ]
-  },
-  {
-    "id": "12",
-    "name": "格劳宾登美术馆新馆",
-    "title": "Bündner Kunstmuseum",
-    "place": "库尔",
-    "frame": "外景",
-    "subject": "混凝土凹格与退入的首层",
-    "checks": [
-      "两面方形凹格在转角的对位和透视变化",
-      "高入口切入格网的宽度与侧壁进深",
-      "入口阴影、首层玻璃与街角地面的交接"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          900
-        ],
-        "sha256": "ac79047f989cea2c16d3010e61a1b5bb962e5008d57fd8ebe759a8fafca017ad",
-        "author": "Adrian Michael",
-        "page": "https://commons.wikimedia.org/wiki/File:B%C3%BCndner_Kunstmuseum_neu2.jpg",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0/"
-        ],
-        "bundled": true,
-        "title": "Bündner Kunstmuseum neu2"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          1028
-        ],
-        "sha256": "78bb1bfa43f3434420adc7d47632180f6725fb8c03e99697b1cb4cc58c48f340",
-        "author": "Adrian Michael",
-        "page": "https://commons.wikimedia.org/wiki/File:B%C3%BCndner_Kunstmuseum_neu1.jpg",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0/"
-        ],
-        "bundled": true,
-        "title": "Bündner Kunstmuseum neu1"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          682,
-          1024
-        ],
-        "sha256": "45a6e9ef623c34917dc21a4fc5a2e46b1b6599a0f93b8247561d9454714549f1",
-        "author": "Kecko",
-        "page": "https://www.flickr.com/photos/kecko/51266522101/",
-        "license": "CC BY 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/2.0/"
-        ],
-        "bundled": true,
-        "title": "Chur - Museum of Art"
-      }
-    ]
-  },
-  {
-    "id": "13",
-    "name": "克劳斯兄弟田野礼拜堂",
-    "title": "Bruder Klaus Field Chapel",
-    "place": "梅歇尼希",
-    "frame": "外景",
-    "subject": "田野中的塔身与三角门",
-    "checks": [
-      "近距离仰视下塔身转角和两面墙的宽度",
-      "底部三角门的朝向、深度和门扇投影",
-      "水平浇筑分层、孔眼疏密与贴地阴影"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          1707
-        ],
-        "sha256": "b8f585f5d731ca8a2472c872988aa589c810caac11d42aa5c056e104816011a6",
-        "author": "Hoebele",
-        "page": "https://commons.wikimedia.org/wiki/File:Bruder_Klaus_Kapelle4.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "Bruder Klaus Kapelle4"
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "a7f838fe55c711bcd510281218add8ba479801b1b9efcacf92717b0b3ec81fff",
-        "author": "© Andreas Axel Kirch / CC BY-SA 4.0 (via Wikimedia Commons)",
-        "page": "https://commons.wikimedia.org/wiki/File:2017-08-20-mechernich-bruder-klaus-kapelle-14.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "2017-08-20-mechernich-bruder-klaus-kapelle-14"
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          1979
-        ],
-        "sha256": "19ce1aa0f0d903f84bde96364b5e55f0de3f13f01aea42ae1cadeedcde24fb80",
-        "author": "© Andreas Axel Kirch / CC BY-SA 4.0 (via Wikimedia Commons)",
-        "page": "https://commons.wikimedia.org/wiki/File:2017-08-20-mechernich-bruder-klaus-kapelle-08.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "2017-08-20-mechernich-bruder-klaus-kapelle-08"
-      }
+    "views": [
+      "从环廊看椭圆天井，两道白色坡道在明亮的内壁前错开。",
+      "从下层确认坡道的底面、栏杆和高墙关系。",
+      "仰看开口外的方窗墙，核对内外标高。"
     ]
   },
   {
@@ -836,10 +287,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          840
+          2042,
+          1340
         ],
-        "sha256": "a93bab3dc55d68c3286d8ea78fa53d1450be37d880aa2fde766d7ed2db569277",
+        "sha256": "4ead64b2a825fa80bcf4066772fff9ec0203ad17b4ce8f2d4e6385f09d87e293",
         "author": "Michael J Fromholtz",
         "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall_at_sunset_June_2013.jpg",
         "license": "CC BY-SA 4.0",
@@ -852,10 +303,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          960
+          2272,
+          1704
         ],
-        "sha256": "d9d8c56c8b5b283b52a5100f525319fbef741c0e5fcfb8bbfc67135c5a711b5c",
+        "sha256": "dce119ed63f4f3caf70ffeac2c737e50dd6178233ec5fe4d41495b4e651acef2",
         "author": "Creando",
         "page": "https://commons.wikimedia.org/wiki/File:LADisneyConcert01.jpg",
         "license": "CC BY-SA 1.0",
@@ -868,10 +319,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          851
+          6016,
+          4000
         ],
-        "sha256": "d11807d806c62f3c0022d43b45c93887e9bf5cdd479aa2d143f11e676183d071",
+        "sha256": "9bb496402997d6836be0c69e881067f2bbc875fa891e221888987e8b8aec6d46",
         "author": "Leviclancy",
         "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall_exterior_04.jpg",
         "license": "CC0",
@@ -881,6 +332,11 @@
         "bundled": true,
         "title": "Walt Disney Concert Hall exterior 04"
       }
+    ],
+    "views": [
+      "蓝调时刻从街角看向入口，冷色金属曲面围住暖亮的玻璃前厅。",
+      "日间侧看高墙的扭转、开缝与悬挑。",
+      "近看不锈钢板的拼缝、弯折和反光。"
     ]
   },
   {
@@ -899,10 +355,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          854
+          2048,
+          1367
         ],
-        "sha256": "67cc88d70ea3f6cb500fbc8836b06b8487b7f4e1b2850cfddd0d9e7210250331",
+        "sha256": "9677d8d157b3edd79bc4f0c21a71e54601928758a685447a15e240ebd26a02e6",
         "author": "Jesús Ignacio Bravo Soler",
         "page": "https://commons.wikimedia.org/wiki/File:Calm_In_The_Mirror_(105964413).jpeg",
         "license": "CC BY 3.0",
@@ -915,10 +371,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          438
+          5114,
+          1750
         ],
-        "sha256": "e9d45ac187784691d2c81eeec843a360fe690647be953a93137ecd474c7b7760",
+        "sha256": "b8f09e55cc173d2ff428ac7adafceeffd0d0e7062682bb3329b33aa397e2315e",
         "author": "Mariordo (Mario Roberto Durán Ortiz)",
         "page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Bilbao_06_2012_Panorama_2680.jpg",
         "license": "CC BY-SA 3.0",
@@ -931,10 +387,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          1920
+          2848,
+          4272
         ],
-        "sha256": "56f1dfd992db8f44a883038d91f05d332f4b7d3d8d606e7dc68ab89c75809256",
+        "sha256": "df44d5de81bd1f975e382333620ebd6150d93f1df377fc4315b26304370c25ea",
         "author": "Ardfern",
         "page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Museum,_Bilbao,_July_2010_(07).JPG",
         "license": "CC BY-SA 3.0",
@@ -944,60 +400,11 @@
         "bundled": true,
         "title": "Guggenheim Museum, Bilbao, July 2010 (07)"
       }
-    ]
-  },
-  {
-    "id": "16",
-    "name": "缙云八号石窟",
-    "title": "Quarry No. 8 · Book Mountain",
-    "place": "缙云",
-    "frame": "室内",
-    "subject": "采石空间中的阅读平台",
-    "checks": [
-      "岩壁收窄和顶部开口",
-      "阶梯、平台和栏杆交会",
-      "石材切痕及天光向下衰减"
     ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          2000,
-          1333
-        ],
-        "sha256": "87ff2b8b9dd1edb740d638adf5fc21372037af90fb6b7b75ade87d0b037a363b",
-        "author": "Ziling Wang · ArchDaily",
-        "page": "https://images.adsttc.com/media/images/62a9/ce7e/3e4b/31f0/ba00/002a/large_jpg/feature.jpg",
-        "license": "本地参考，发布及再分发许可未核实",
-        "terms": [],
-        "bundled": false
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          1920
-        ],
-        "sha256": "fb3072476915c1c03487196a4feeb90243d3227eb555b2af575677bd519de46a",
-        "author": "Ziling Wang · ArchDaily",
-        "page": "https://images.adsttc.com/media/images/62a8/6d40/3e4b/313d/ec00/000e/large_jpg/_ENZ8213.jpg",
-        "license": "本地参考，发布及再分发许可未核实",
-        "terms": [],
-        "bundled": false
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          2000,
-          1333
-        ],
-        "sha256": "12fce4488f618e43b51b939d3d8430152becb40a3a3461fd35e0358b9899db05",
-        "author": "署名见原出处",
-        "page": "https://images.adsttc.com/media/images/62a8/6d94/3e4b/313d/ec00/001c/large_jpg/_ENZ9500.jpg",
-        "license": "本地参考，发布及再分发许可未核实",
-        "terms": [],
-        "bundled": false
-      }
+    "views": [
+      "从河对岸看钛板曲面群，保留水线以下的完整倒影和云光。",
+      "沿河横向展开，核对两翼、桥和高塔的相对位置。",
+      "近看弧面包覆、玻璃退距和下缘。"
     ]
   },
   {
@@ -1052,69 +459,11 @@
         "terms": [],
         "bundled": false
       }
-    ]
-  },
-  {
-    "id": "18",
-    "name": "布列塔尼议会大厦",
-    "title": "Palais du Parlement de Bretagne",
-    "place": "雷恩",
-    "frame": "外景",
-    "subject": "广场正立面与坡屋顶",
-    "checks": [
-      "中轴、两翼及屋顶起伏",
-      "窗列、檐线和底层石砌拱口",
-      "石材与深色屋顶的光泽差别"
     ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          564
-        ],
-        "sha256": "3b3bd05dbde5a0744935949f699442453c75de268045305a2bc952e1a3470102",
-        "page": "https://commons.wikimedia.org/wiki/File:Palais_du_parlement_de_Bretagne.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Palais_du_parlement_de_Bretagne.jpg/1280px-Palais_du_parlement_de_Bretagne.jpg",
-        "author": "P. Danilo Royet",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          960
-        ],
-        "sha256": "e8853ce0585a897f46b271917cc6f50d8b0ece43c47e298e921501469460c743",
-        "page": "https://commons.wikimedia.org/wiki/File:Rennes_-_Palais_du_parlement_de_Bretagne,_fa%C3%A7ade.JPG",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rennes_-_Palais_du_parlement_de_Bretagne,_fa%C3%A7ade.JPG/1280px-Rennes_-_Palais_du_parlement_de_Bretagne,_fa%C3%A7ade.JPG",
-        "author": "Pymouss",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          1920
-        ],
-        "sha256": "6ba746e1a87129943d0bb0d0e52849ffd0048be4de382be593ebef36cb2cce66",
-        "page": "https://commons.wikimedia.org/wiki/File:Portion_de_la_fa%C3%A7ade_est,_palais_du_parlement_de_Bretagne,_Rennes,_France.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Portion_de_la_fa%C3%A7ade_est,_palais_du_parlement_de_Bretagne,_Rennes,_France.jpg/1280px-Portion_de_la_fa%C3%A7ade_est,_palais_du_parlement_de_Bretagne,_Rennes,_France.jpg",
-        "author": "Édouard Hue (User:EdouardHue)",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true
-      }
+    "views": [
+      "隔着展厅看伞拱沿立柱分叉，右侧高窗照亮弧面的转折。",
+      "从楼梯侧看拱脚、平台和栏杆的前后关系。",
+      "靠近高窗核对墙厚、窗洞进深与采光方向。"
     ]
   },
   {
@@ -1133,10 +482,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          889
+          5723,
+          3975
         ],
-        "sha256": "2155da9560ee0b248cfd966976e65278d9b28bd9b6182ffd754428562a83c6a3",
+        "sha256": "aaf0ae647dca5b9747e110eba0616fef823baea8ffd36fe529ed24fbf3b95032",
         "author": "Arild Vågen",
         "page": "https://commons.wikimedia.org/wiki/File:WTC_Transportation_Hub_August_2017_01.jpg",
         "license": "CC BY-SA 4.0",
@@ -1149,10 +498,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          1029
+          3377,
+          2716
         ],
-        "sha256": "38b42891c5b511303071725579852d5e97a410ba4fc7f5ab0f93648a6914039a",
+        "sha256": "9ecb88c34c3208a1157bc0ab97c87d70362b95553e5a400e756e160c9e8bd217",
         "author": "Rhododendrites",
         "page": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center_through_the_Oculus_(91538).jpg",
         "license": "CC BY-SA 4.0",
@@ -1165,10 +514,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          960
+          2048,
+          1536
         ],
-        "sha256": "dd83d55b3b6c0f871f1a0efdbef106d0d83e3702ef14dbb9d6a25572acaaa3b1",
+        "sha256": "12989f432827cf17c08c88127660d301ca96eeef48db3ab7d2a7c76bdfb8a24f",
         "page": "https://commons.wikimedia.org/wiki/File%3AOculus_Interior_901.jpg",
         "author": "Kidfly182",
         "license": "CC BY 4.0",
@@ -1178,6 +527,11 @@
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Oculus_Interior_901.jpg/1280px-Oculus_Interior_901.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
         "bundled": true
       }
+    ],
+    "views": [
+      "在上层端部沿大厅长轴俯看，天窗和白肋一直引到远端与站厅地面。",
+      "仰看天窗中缝、玻璃横档与肋间的暗部。",
+      "沿肋条看天窗末端，确认开口深度和收口。"
     ]
   },
   {
@@ -1196,10 +550,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          788
+          2294,
+          1412
         ],
-        "sha256": "088f01b3fe8b36ed47dc45ad6e52893867ce7758049ace0660c32fea834b3274",
+        "sha256": "8e12ef8b647bb3ca7a8b38d0e08833c42d7938026831c81708ee4d374866a870",
         "author": "Gunnar Klack",
         "page": "https://commons.wikimedia.org/wiki/File:Phillips-Exeter-Academy-Library-Interior-Exeter-New-Hampshire-Apr-2014-a.jpg",
         "license": "CC BY-SA 4.0",
@@ -1228,10 +582,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          960
+          2560,
+          1920
         ],
-        "sha256": "f62ff6b18d64ab51708895d3d3b2bd77ea4c553d34fa0f89614722176b190d58",
+        "sha256": "3b5c75fb49dd236044a581cdea72b8fe577c5d82428c7c276e0eda341349b7e6",
         "author": "Daderot",
         "page": "https://commons.wikimedia.org/wiki/File:Phillips_Exeter_-_library_4.JPG",
         "license": "Public domain",
@@ -1241,6 +595,11 @@
         "bundled": true,
         "title": "Phillips Exeter - library 4"
       }
+    ],
+    "views": [
+      "正对中庭圆洞，左右两侧的圆弧把视线引向洞后的木色书库。",
+      "斜看相邻两面圆洞如何在角柱相接。",
+      "仰看顶梁、采光带和光线进入书库的路径。"
     ]
   },
   {
@@ -1295,132 +654,11 @@
         "terms": [],
         "bundled": false
       }
-    ]
-  },
-  {
-    "id": "22",
-    "name": "孟加拉国国民议会大厦",
-    "title": "Jatiya Sangsad Bhaban",
-    "place": "达卡",
-    "frame": "外景",
-    "subject": "草坪与台阶上方的正立面",
-    "checks": [
-      "正立面与两翼的转向和高度，斜侧图辅助判断退距",
-      "三角洞与圆洞的位置、洞壁厚度及阴影",
-      "混凝土分带、红色大台阶和前方草坪的尺度"
     ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          960
-        ],
-        "sha256": "b39853394a3ca7440a2495224e21a9540354ebf07270a5358538e1a7db4616fc",
-        "page": "https://commons.wikimedia.org/wiki/File:Jatiya_Sangsad_Bhaban,_Dhaka,_Bangladesh.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Jatiya_Sangsad_Bhaban,_Dhaka,_Bangladesh.jpg/1280px-Jatiya_Sangsad_Bhaban,_Dhaka,_Bangladesh.jpg",
-        "author": "Subarashitours",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          996
-        ],
-        "sha256": "121b410948ebe02293874e79575bf523c38df9090a6d273c8fee7dbe50795975",
-        "page": "https://commons.wikimedia.org/wiki/File:Jatiya_Sangsad_Bhaban.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Jatiya_Sangsad_Bhaban.jpg/1280px-Jatiya_Sangsad_Bhaban.jpg",
-        "author": "IshratPinky",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "aae111193ff324d057d1f2ccc08e15049fe0ea14d02466f83b137510bc6ef79c",
-        "author": "Wasiul Bahar",
-        "page": "https://commons.wikimedia.org/wiki/File:Jatiya_Sangsad_Bhaban_3.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true,
-        "title": "Jatiya Sangsad Bhaban 3"
-      }
-    ]
-  },
-  {
-    "id": "23",
-    "name": "保拉·雷戈故事之家",
-    "title": "Casa das Histórias Paula Rego",
-    "place": "卡斯凯什",
-    "frame": "外景",
-    "subject": "两座红色截锥塔与院墙",
-    "checks": [
-      "双塔相对位置和收分",
-      "塔脚与低矮长墙的连接",
-      "红色混凝土纹理与林下投影"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "031268b1740c93fd385ffb1c1242500e20066736386e8b99322503dc5487080c",
-        "page": "https://commons.wikimedia.org/wiki/File:Casa_das_Hist%C3%B3rias_Paula_Rego_-_Cascais_-_Portugal_(52518676547).jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Casa_das_Hist%C3%B3rias_Paula_Rego_-_Cascais_-_Portugal_(52518676547).jpg/1280px-Casa_das_Hist%C3%B3rias_Paula_Rego_-_Cascais_-_Portugal_(52518676547).jpg",
-        "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-        "license": "CC BY-SA 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/2.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          853
-        ],
-        "sha256": "f3f3baadeab12a5fc1e5b0316e7267cc67231f302342c15461aacf1fae24698c",
-        "page": "https://commons.wikimedia.org/wiki/File:Casa_das_Hist%C3%B3rias_Paula_Rego_-_Cascais_-_Portugal_(52519701393).jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Casa_das_Hist%C3%B3rias_Paula_Rego_-_Cascais_-_Portugal_(52519701393).jpg/1280px-Casa_das_Hist%C3%B3rias_Paula_Rego_-_Cascais_-_Portugal_(52519701393).jpg",
-        "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-        "license": "CC BY-SA 2.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/2.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          962
-        ],
-        "sha256": "ab08dd44d625cd3686fb2217cd4ef3ff8cfd8c2f0b662805ceaeeb9f35864010",
-        "page": "https://commons.wikimedia.org/wiki/File:Casa_das_Historias_Souto_Moura_2.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Casa_das_Historias_Souto_Moura_2.jpg/1280px-Casa_das_Historias_Souto_Moura_2.jpg",
-        "author": "Manuelvbotelho",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true
-      }
+    "views": [
+      "正对木质厅体，保留横向开口、上方菱形天窗和地面反射的上下对应。",
+      "沿幕墙侧看木墙底部、曲面与外立面距离。",
+      "近看木纹走向、暗缝和栏板圆角。"
     ]
   },
   {
@@ -1429,36 +667,36 @@
     "title": "Louvre Abu Dhabi",
     "place": "阿布扎比",
     "frame": "庭院",
-    "subject": "水庭上方的多层穹顶",
+    "subject": "穹顶下的光斑、白墙与水上平台",
     "checks": [
-      "多层穹顶杆件的交叠、孔隙与顶光透入",
-      "两侧白墙板缝、远处水平开口与水边台阶的错位",
-      "白色体量的受光层次、前景暗水与后方亮水的倒影"
+      "多层穹顶杆件相互穿插，靠近白墙处有一层较细的透光格网",
+      "左墙深色横窗、右墙小开口和水边平台的错位，核对板缝如何绕过开口",
+      "顶光斑点在墙面和台阶上的疏密变化，深浅水域的倒影应对应上方体量"
     ],
     "photos": [
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          854
+          6720,
+          4480
         ],
-        "sha256": "cdbe32586ed24aece8dd7777e441c75ecb22807a5ae0c59ad36c4a0ec5a4f387",
-        "author": "Francisco Anzola",
-        "page": "https://commons.wikimedia.org/wiki/File:Water_Under_The_Canopy_(250155755).jpeg",
-        "license": "CC BY 3.0",
+        "sha256": "5f89dd3cf6625ff5a5d2e3b6ac11a6b2fd8c308206a9b6bfc2ca272b038299ff",
+        "page": "https://commons.wikimedia.org/wiki/File:Louvre_abu_dhabi,_interno,_cortile_coperto_02.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Louvre_abu_dhabi,_interno,_cortile_coperto_02.jpg/1280px-Louvre_abu_dhabi,_interno,_cortile_coperto_02.jpg",
+        "author": "Francesco Bini",
+        "license": "CC BY-SA 4.0",
         "terms": [
-          "https://creativecommons.org/licenses/by/3.0"
+          "https://creativecommons.org/licenses/by-sa/4.0"
         ],
-        "bundled": true,
-        "title": "Water Under The Canopy (250155755)"
+        "bundled": true
       },
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          853
+          6720,
+          4480
         ],
-        "sha256": "9b941f951a5620ecede65c561101934b981ad8408ea7302d92f3395db546173f",
+        "sha256": "b69ea8ec86219b7204535eb66a0b1eb30d5693eb294877f2336ed02625a80302",
         "page": "https://commons.wikimedia.org/wiki/File:Louvre_abu_dhabi,_interno,_cortile_coperto_01.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Louvre_abu_dhabi,_interno,_cortile_coperto_01.jpg/1280px-Louvre_abu_dhabi,_interno,_cortile_coperto_01.jpg",
         "author": "Francesco Bini",
@@ -1471,82 +709,24 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          853
+          2048,
+          1367
         ],
-        "sha256": "1633950776200d5d9a12ce5bfa2b0ef8b921bc2443817790d16104df3a2ef393",
-        "page": "https://commons.wikimedia.org/wiki/File:Louvre_abu_dhabi,_interno,_cortile_coperto_02.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Louvre_abu_dhabi,_interno,_cortile_coperto_02.jpg/1280px-Louvre_abu_dhabi,_interno,_cortile_coperto_02.jpg",
-        "author": "Francesco Bini",
-        "license": "CC BY-SA 4.0",
+        "sha256": "e5469ed0bf7276452e3aeb070d5a6ae18112abff229050da3a1f3671a6e8ecfb",
+        "author": "Francisco Anzola",
+        "page": "https://commons.wikimedia.org/wiki/File:Water_Under_The_Canopy_(250155755).jpeg",
+        "license": "CC BY 3.0",
         "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
-        ],
-        "bundled": true
-      }
-    ]
-  },
-  {
-    "id": "25",
-    "name": "阿利耶夫中心",
-    "title": "Heydar Aliyev Center",
-    "place": "巴库",
-    "frame": "外景",
-    "subject": "白色曲壳与玻璃入口",
-    "checks": [
-      "曲壳从高点回落至低翼与草坡的连续转折",
-      "正面玻璃轮廓和可辨窗格，背面图仅辅助判断板缝",
-      "曲面反射的明暗变化与前景水面倒影的对应"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          720
-        ],
-        "sha256": "5f308bb1927793bff0477088002395c20e56f88785f96a13c0a4fbb39982e509",
-        "page": "https://commons.wikimedia.org/wiki/File:HEIDAR_ALIYEV_CENTER_WIDE_ANGLE.%D7%96%D7%95%D7%95%D7%99%D7%AA_%D7%A8%D7%97%D7%91%D7%94_%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%99%D7%99%D7%93%D7%A8_%D7%90%D7%9C%D7%99%D7%99%D7%91.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/HEIDAR_ALIYEV_CENTER_WIDE_ANGLE.%D7%96%D7%95%D7%95%D7%99%D7%AA_%D7%A8%D7%97%D7%91%D7%94_%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%99%D7%99%D7%93%D7%A8_%D7%90%D7%9C%D7%99%D7%99%D7%91.jpg/1280px-HEIDAR_ALIYEV_CENTER_WIDE_ANGLE.%D7%96%D7%95%D7%95%D7%99%D7%AA_%D7%A8%D7%97%D7%91%D7%94_%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%99%D7%99%D7%93%D7%A8_%D7%90%D7%9C%D7%99%D7%99%D7%91.jpg",
-        "author": "Avisadehh",
-        "license": "CC0",
-        "terms": [
-          "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          720
-        ],
-        "sha256": "baed534fe185ca787a96f59a5a1ebda907274dfffb7451e695b451464628d7bd",
-        "page": "https://commons.wikimedia.org/wiki/File:HEIDAR_ALIYEV_CENTER_AND_GARDENS.%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%99%D7%99%D7%93%D7%A8_%D7%90%D7%9C%D7%99%D7%99%D7%91_%D7%95%D7%94%D7%93%D7%A9%D7%90.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/HEIDAR_ALIYEV_CENTER_AND_GARDENS.%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%99%D7%99%D7%93%D7%A8_%D7%90%D7%9C%D7%99%D7%99%D7%91_%D7%95%D7%94%D7%93%D7%A9%D7%90.jpg/1280px-HEIDAR_ALIYEV_CENTER_AND_GARDENS.%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%99%D7%99%D7%93%D7%A8_%D7%90%D7%9C%D7%99%D7%99%D7%91_%D7%95%D7%94%D7%93%D7%A9%D7%90.jpg",
-        "author": "Avisadehh",
-        "license": "CC0",
-        "terms": [
-          "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          720
-        ],
-        "sha256": "e9370b2f96d03d3928577aefa981689058da391679dda3cfc71d54f60825fc51",
-        "author": "Tərxan Paşazadə",
-        "page": "https://commons.wikimedia.org/wiki/File:Bak%C4%B1,_Heyd%C9%99r_%C6%8Fliyev_M%C9%99rk%C9%99zi_-_2.jpg",
-        "license": "CC BY-SA 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/4.0"
+          "https://creativecommons.org/licenses/by/3.0"
         ],
         "bundled": true,
-        "title": "Bakı, Heydər Əliyev Mərkəzi - 2"
+        "title": "Water Under The Canopy (250155755)"
       }
+    ],
+    "views": [
+      "从台阶边斜看水庭，穹顶的透光斑从白墙落到水面和窄平台。",
+      "向左看阶梯与后墙，确认星点投影和墙板接缝。",
+      "隔水看白色体量之间的退距、廊桥和穹顶下缘。"
     ]
   },
   {
@@ -1565,10 +745,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          960
+          4577,
+          3433
         ],
-        "sha256": "be0e21dc13ca8581e62f08ae9de0271a4af43fe0eccd8f2ed5732e52a64ea62f",
+        "sha256": "6bf71d7b6342363fadcc836ee41cb3d569868d6ef5ffc40ce79056fd58121002",
         "page": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie,_Hamburg.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Elbphilharmonie,_Hamburg.jpg/1280px-Elbphilharmonie,_Hamburg.jpg",
         "author": "Hackercatxxy",
@@ -1581,10 +761,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          1280
+          3840,
+          3840
         ],
-        "sha256": "db353d9a11b5af23c44d4e71846ac0ad3f8f527ca30ad7c39527d60da2806ff2",
+        "sha256": "fa11b1b209ecd4287c9d39bc77823bb8763eb68ca15863e2eadd3a887b3c7d68",
         "page": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_(Hamburg,_2019).jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Elbphilharmonie_(Hamburg,_2019).jpg/1280px-Elbphilharmonie_(Hamburg,_2019).jpg",
         "author": "JoachimKohler-HB",
@@ -1597,10 +777,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          861
+          2048,
+          1378
         ],
-        "sha256": "176eb305ae2de888bef564097a4b0583f4d27247015ff43ae15f36785ffaf627",
+        "sha256": "0550958553ec1520722c79addba12f15ff3639541d9a4098a5a37ddcea8094fe",
         "page": "https://commons.wikimedia.org/wiki/File:Facade_Of_The_Elbphilharmony_In_Hamburg_(218587391).jpeg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Facade_Of_The_Elbphilharmony_In_Hamburg_(218587391).jpeg/1280px-Facade_Of_The_Elbphilharmony_In_Hamburg_(218587391).jpeg",
         "author": "Wolfgang Weber",
@@ -1610,6 +790,11 @@
         ],
         "bundled": true
       }
+    ],
+    "views": [
+      "隔易北河看完整立面，红砖仓库上方的玻璃波峰映着蓝天。",
+      "从侧面核对基座与玻璃体量之间的公共平台。",
+      "近看玻璃单元的弯曲、开窗和反射错位。"
     ]
   },
   {
@@ -1628,10 +813,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          848
+          4796,
+          3176
         ],
-        "sha256": "f93b73647f27b68827c5f0158c8b70c644a569c74aaebb78f4c6e096d5108b0c",
+        "sha256": "97783b5b557b882dedff8792fb482244f9e643c7247333ebf64895bdf2cfa7ea",
         "page": "https://commons.wikimedia.org/wiki/File:SydneyOperaHouse_sunny_view_from_west.jpeg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/SydneyOperaHouse_sunny_view_from_west.jpeg/1280px-SydneyOperaHouse_sunny_view_from_west.jpeg",
         "author": "Danny15",
@@ -1644,10 +829,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          960
+          4608,
+          3456
         ],
-        "sha256": "f807a8d8309dd4d5867c8f5db85cc15c2658181fb0217bce7fdcd1172ccf1690",
+        "sha256": "85d81d2ef368d8caa2325c98fcf9d44e3d1a5239f0e54410faf2007ded2eee26",
         "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_Sydney_Harbour.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sydney_Opera_House_from_Sydney_Harbour.jpg/1280px-Sydney_Opera_House_from_Sydney_Harbour.jpg",
         "author": "KeepActive Australia",
@@ -1660,10 +845,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          960
+          5184,
+          3888
         ],
-        "sha256": "b5bb4bdd3f858b6edac459afa54810dbb36febdd5d7218a90afdcad8864a0aeb",
+        "sha256": "c340ab75be9043739c5b9adf03205feffb7d3a184366caf453111c437abbd1e8",
         "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_the_harbour.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Opera_House_from_the_harbour.jpg/1280px-Sydney_Opera_House_from_the_harbour.jpg",
         "author": "-jkb-",
@@ -1673,6 +858,11 @@
         ],
         "bundled": true
       }
+    ],
+    "views": [
+      "从港湾横看帆形屋盖，整组壳顶在台基上逐层重叠。",
+      "端面核对壳脚、扇形玻璃和临水台阶。",
+      "斜侧面确认主次厅之间的高低和壳片覆盖。"
     ]
   },
   {
@@ -1691,10 +881,10 @@
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          623
+          4616,
+          2248
         ],
-        "sha256": "f5a6419626fd6ce3bcaa96ea2bbf9c5c747799e1fee61b37f6cc1e1fd91edd41",
+        "sha256": "39d1e8387e213d262990d1d343a68bff464fa49007b3be9fee3211b18a24a511",
         "page": "https://commons.wikimedia.org/wiki/File:Louvre_at_dusk.JPG",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Louvre_at_dusk.JPG/1280px-Louvre_at_dusk.JPG",
         "author": "Martin Falbisoner",
@@ -1707,10 +897,10 @@
       {
         "file": "ref1.jpg",
         "px": [
-          1280,
-          706
+          3928,
+          2168
         ],
-        "sha256": "dd7887eb76146cc9d91f22aafa56375bf97fd8a15005421ca4d365562c8ba15c",
+        "sha256": "20eaf15dd44c7e9643cb93267e187e8fde3a9507223fa6605509c0edbf46264f",
         "page": "https://commons.wikimedia.org/wiki/File:Cour_Napol%C3%A9on_and_Louvre_Pyramid_on_a_sunny_day,_Paris.jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Cour_Napol%C3%A9on_and_Louvre_Pyramid_on_a_sunny_day,_Paris.jpg/1280px-Cour_Napol%C3%A9on_and_Louvre_Pyramid_on_a_sunny_day,_Paris.jpg",
         "author": "Aliva Sahoo",
@@ -1723,10 +913,10 @@
       {
         "file": "ref2.jpg",
         "px": [
-          1280,
-          960
+          2048,
+          1536
         ],
-        "sha256": "6f8744224150073ec2352c0d97f28ca08306733b748889b9592f49288c3f7625",
+        "sha256": "2a71514b75fb0ae648e3b3e2fa923c3415e8746667de4aca90517c987348cb00",
         "page": "https://commons.wikimedia.org/wiki/File:Paris_75001_Cour_Napol%C3%A9on_Louvre_pyramid_detail_20120629_(01).jpg",
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Paris_75001_Cour_Napol%C3%A9on_Louvre_pyramid_detail_20120629_(01).jpg/1280px-Paris_75001_Cour_Napol%C3%A9on_Louvre_pyramid_detail_20120629_(01).jpg",
         "author": "Nick Thweatt",
@@ -1736,31 +926,104 @@
         ],
         "bundled": true
       }
+    ],
+    "views": [
+      "暮色中从广场中轴看金字塔，暖色内透映在蓝色铺地上。",
+      "白天看宫殿围合、前景水池与玻璃基座。",
+      "从内侧确认玻璃拼格、连接件和钢索层次。"
     ]
   },
   {
-    "id": "29",
-    "name": "罗马斗兽场",
-    "title": "Colosseum",
-    "place": "罗马",
+    "id": "31",
+    "name": "萨伏伊别墅",
+    "title": "Villa Savoye",
+    "place": "普瓦西",
     "frame": "外景",
-    "subject": "残缺外环与层叠拱廊",
+    "subject": "草坪转角的架空柱、水平长窗与露台",
     "checks": [
-      "椭圆外环的缺口和层高",
-      "拱券在曲面上的透视节奏",
-      "外环后方的第二层结构与孔洞阴影"
+      "二层转角上下两道白带的厚度、悬挑与细柱间距",
+      "左侧连续窗、右侧露台敞口和底层弧形玻璃不能用同一种窗格替代",
+      "屋顶弧墙的高度、底层绿墙的退距和柱廊落地阴影"
+    ],
+    "photos": [
+      {
+        "author": "Jean-Pierre Dalbéra",
+        "title": "La Villa Savoye de Le Corbusier (Poissy, France)",
+        "page": "https://www.flickr.com/photos/dalbera/44084178102/",
+        "license": "CC BY 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by/2.0/"
+        ],
+        "bundled": true,
+        "px": [
+          1024,
+          683
+        ],
+        "sha256": "a90765f3819ba4666e3eb5ce33bb633ac8effea82b9211d479baf4387a380e3d",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Jean-Pierre Dalbéra",
+        "title": "La Villa Savoye de Le Corbusier (Poissy, France)",
+        "page": "https://www.flickr.com/photos/dalbera/43250870705/",
+        "license": "CC BY 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by/2.0/"
+        ],
+        "bundled": true,
+        "px": [
+          1024,
+          576
+        ],
+        "sha256": "328f51ddb604642e339d9b190db6977514f284e92f76e7281beb35579a730d0a",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "Jean-Pierre Dalbéra",
+        "title": "La Villa Savoye de Le Corbusier (Poissy, France)",
+        "page": "https://www.flickr.com/photos/dalbera/30282887738/",
+        "license": "CC BY 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by/2.0/"
+        ],
+        "bundled": true,
+        "px": [
+          1023,
+          683
+        ],
+        "sha256": "fc6a026ee33d503de133af0099f7f3827925387c0b339fb86ceb1d396ccf75f7",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "草坪斜看转角，左侧连续长窗与右侧敞露的屋顶花园同框，底层架空。",
+      "从柱下观察弧形玻璃、门和绿色车库的退距。",
+      "进入露台核对露天开间与屋顶弧墙。"
+    ]
+  },
+  {
+    "id": "04",
+    "name": "金贝尔艺术博物馆（康馆）",
+    "title": "Kimbell Art Museum",
+    "place": "沃思堡",
+    "frame": "室内",
+    "subject": "拱顶展厅与反光翼",
+    "checks": [
+      "拱壳曲率与跨间节奏",
+      "天光槽和反光翼间的空隙",
+      "拱面受光梯度与展墙顶部收口"
     ],
     "photos": [
       {
         "file": "target.jpg",
         "px": [
-          1280,
-          853
+          6000,
+          4000
         ],
-        "sha256": "3188fefc24c95b8ea66e9f1ac89bda9c9b8f46299e91b7343f7868614ac05b63",
-        "page": "https://commons.wikimedia.org/wiki/File:ColloseumRome.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/ColloseumRome.jpg/1280px-ColloseumRome.jpg",
-        "author": "Adri45an",
+        "sha256": "b8f339d0dafb09b03fa6cd8f7d645eb30183d8ac7e1328e0691109be9fdde378",
+        "page": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_interior_01.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Kimbell_Art_Museum_interior_01.jpg/1280px-Kimbell_Art_Museum_interior_01.jpg",
+        "author": "Joe Mabel",
         "license": "CC BY-SA 4.0",
         "terms": [
           "https://creativecommons.org/licenses/by-sa/4.0"
@@ -1771,97 +1034,583 @@
         "file": "ref1.jpg",
         "px": [
           1280,
-          853
+          956
         ],
-        "sha256": "9b96d913a85064d20b821440d91006b026b4beaae75b6c3231a045d4b8754a92",
-        "page": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_arches_in_Rome.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Colosseum_exterior_arches_in_Rome.jpg/1280px-Colosseum_exterior_arches_in_Rome.jpg",
-        "author": "Lianguanlun",
-        "license": "CC BY 4.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by/4.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref2.jpg",
-        "px": [
-          1280,
-          850
-        ],
-        "sha256": "98ab91d7b2733e5cc6d572838ab2a76b7d16e14d77214ba4e448f659b82da010",
-        "page": "https://commons.wikimedia.org/wiki/File:Rome_-_Exterior_of_the_Colosseum_(5178267201).jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Rome_-_Exterior_of_the_Colosseum_(5178267201).jpg/1280px-Rome_-_Exterior_of_the_Colosseum_(5178267201).jpg",
-        "author": "Dennis G. Jarvis",
+        "sha256": "d9dd4f76a2622562b83d57022be3ed4dcca86828de4bcbc67aad20dc40c83b3b",
+        "page": "https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_vault_and_light_reflector.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kimbell_Art_Museum_vault_and_light_reflector.jpg/1280px-Kimbell_Art_Museum_vault_and_light_reflector.jpg",
+        "author": "grabadonut",
         "license": "CC BY-SA 2.0",
         "terms": [
           "https://creativecommons.org/licenses/by-sa/2.0"
         ],
         "bundled": true
-      }
-    ]
-  },
-  {
-    "id": "30",
-    "name": "泰姬陵",
-    "title": "Taj Mahal",
-    "place": "阿格拉",
-    "frame": "外景",
-    "subject": "主轴水池与陵墓",
-    "checks": [
-      "穹顶、四角塔与主体比例",
-      "中央拱门和侧壁凹龛层次",
-      "白色石材受光和水池镜像"
-    ],
-    "photos": [
-      {
-        "file": "target.jpg",
-        "px": [
-          1280,
-          857
-        ],
-        "sha256": "060e2e72213d19a695df1785a554006c06e35f6ab4f584da3ab38b86e015babb",
-        "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Front.JPG",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Taj_Mahal_Front.JPG/1280px-Taj_Mahal_Front.JPG",
-        "author": "Shikhar Sharma",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true
-      },
-      {
-        "file": "ref1.jpg",
-        "px": [
-          1280,
-          1280
-        ],
-        "sha256": "fd6f953031b03eea576f3773d9f84c23237857cc3cced9d1d00a85cf77b9793a",
-        "page": "https://commons.wikimedia.org/wiki/File:Agra-Taj_Mahal-North_Face-20131019.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Agra-Taj_Mahal-North_Face-20131019.jpg/1280px-Agra-Taj_Mahal-North_Face-20131019.jpg",
-        "author": "Daniel VILLAFRUELA",
-        "license": "CC BY-SA 3.0",
-        "terms": [
-          "https://creativecommons.org/licenses/by-sa/3.0"
-        ],
-        "bundled": true
       },
       {
         "file": "ref2.jpg",
         "px": [
           1280,
-          829
+          1707
         ],
-        "sha256": "6c1c349d38f39d5bbd8496ab963d73e2840d6a2033099c4057c07b5610cb6a00",
-        "page": "https://commons.wikimedia.org/wiki/File:View_of_Taj_Mahal,_Agra.jpg",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/View_of_Taj_Mahal,_Agra.jpg/1280px-View_of_Taj_Mahal,_Agra.jpg",
-        "author": "Rohit Sharma",
+        "sha256": "dad5a60518c8830f974de7cd3267ce575f237cba5481731d6ddd46dc0d5040bc",
+        "page": "https://commons.wikimedia.org/wiki/File:DFWKimbell_Interior.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/DFWKimbell_Interior.jpg/1280px-DFWKimbell_Interior.jpg",
+        "author": "Bubulina26",
         "license": "CC BY-SA 4.0",
         "terms": [
           "https://creativecommons.org/licenses/by-sa/4.0"
         ],
         "bundled": true
       }
+    ],
+    "views": [
+      "站在门框内沿拱顶长轴看，反光翼、展墙和木地面共同指向远端。",
+      "仰看反光翼与拱顶之间的天光缝。",
+      "斜看展墙上缘与拱脚，判断跨间进深。"
+    ]
+  },
+  {
+    "id": "32",
+    "name": "千禧教堂",
+    "title": "Jubilee Church · Dio Padre Misericordioso",
+    "place": "罗马",
+    "frame": "外景",
+    "subject": "入口广场上递升的三片白色弧壳",
+    "checks": [
+      "左向右逐级升高的壳尖、各片弧度和间隙",
+      "最大壳片的厚度、玻璃门厅的退距和右侧钟塔开槽",
+      "白壳的分块和弧面受光变化、前景横向长影与入口阴影"
+    ],
+    "photos": [
+      {
+        "author": "Vincenzo Pentangelo",
+        "title": "Chiesa di Dio Padre Misericordioso Roma",
+        "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Dio_Padre_Misericordioso_Roma.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          4724,
+          3350
+        ],
+        "sha256": "e4344308763d85271e9a75eaf463415e2e1b0c8126b23bfc39f0baf162e68a57",
+        "file": "target.jpg"
+      },
+      {
+        "author": "manuel pagani - Mm4mm",
+        "title": "Chiesa di Dio Padre Misericordioso - Roma",
+        "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Dio_Padre_Misericordioso_-_Roma.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          4288,
+          2848
+        ],
+        "sha256": "2dcc34d72bd9e9ad1d50bbd70126223acecb85aee7d5588146d3e704d8a919d2",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "MBM51",
+        "title": "Roma - chiesa di Dio Padre Misericordioso - vista dalla piazza",
+        "page": "https://commons.wikimedia.org/wiki/File:Roma_-_chiesa_di_Dio_Padre_Misericordioso_-_vista_dalla_piazza.jpg",
+        "license": "CC BY-SA 3.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/3.0"
+        ],
+        "bundled": true,
+        "px": [
+          3648,
+          2736
+        ],
+        "sha256": "f2ce287e69babc5650b8172b8234ae74bf2eb5be0368ab3a1d31498bda6bf52c",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "从广场面向入口，三道白色弧壳被蓝灰色云层勾出，地面长影横穿前景。",
+      "绕到背面看三片壳体的间距、弧度和分块。",
+      "近看弧壳与玻璃门厅、钟塔的前后位置。"
+    ]
+  },
+  {
+    "id": "33",
+    "name": "巴格斯韦德教堂",
+    "title": "Bagsværd Church",
+    "place": "巴格斯韦德",
+    "frame": "室内",
+    "subject": "沿白色曲顶望向管风琴",
+    "checks": [
+      "顶棚的低卷边、亮部转折与端部拱形光带，核对左右高低关系",
+      "管风琴台、左侧格墙和右侧座席的遮挡与标高",
+      "模板细纹沿曲面延伸，天光沿屋顶渐变，底部有独立的侧窗透光"
+    ],
+    "photos": [
+      {
+        "author": "seier+seier",
+        "title": "Jørn utzon, bagsværd kirke - bagsvaerd church, copenhagen 1967-1976 (5958688179)",
+        "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rn_utzon,_bagsv%C3%A6rd_kirke_-_bagsvaerd_church,_copenhagen_1967-1976_(5958688179).jpg",
+        "license": "CC BY 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by/2.0"
+        ],
+        "bundled": true,
+        "px": [
+          4179,
+          4743
+        ],
+        "sha256": "1f0295872f849f18e3deb1608d0f912fa83ea895e9af43d85aa29f869ce0ffc8",
+        "file": "target.jpg"
+      },
+      {
+        "author": "seier+seier",
+        "title": "Bagsværd Church vaults",
+        "page": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_Church_vaults.jpg",
+        "license": "CC BY 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by/2.0"
+        ],
+        "bundled": true,
+        "px": [
+          3850,
+          4645
+        ],
+        "sha256": "62b4fad8cd8ff057b2a767f8efed1c5839465be2ebbf4cb1fd112f120843cc26",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "seier+seier",
+        "title": "Jørn utzon, bagsværd kirke - bagsvaerd church, copenhagen 1967-1976 (5897654850)",
+        "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8rn_utzon,_bagsv%C3%A6rd_kirke_-_bagsvaerd_church,_copenhagen_1967-1976_(5897654850).jpg",
+        "license": "CC BY 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by/2.0"
+        ],
+        "bundled": true,
+        "px": [
+          4330,
+          5014
+        ],
+        "sha256": "5a393cc2c8a1f366a0d3e407035266a3e3a3a072b87abd3a92bcbef12d737d73",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "面向管风琴看两侧起伏的白色顶棚，天光沿曲面逐渐变暗。",
+      "从座席一侧核对低檐、夹层和侧窗。",
+      "反向看祭坛侧的格墙、端部采光与顶棚交接。"
+    ]
+  },
+  {
+    "id": "34",
+    "name": "Zeitz MOCAA 非洲当代艺术博物馆",
+    "title": "Zeitz Museum of Contemporary Art Africa",
+    "place": "开普敦",
+    "frame": "室内",
+    "subject": "切开的混凝土筒仓与高空天窗",
+    "checks": [
+      "顶部圆筒逐渐被斜切成椭圆、长滴形，核对每个可见边界和孔隙",
+      "中庭近侧切口的厚度、远侧竖筒接到楼板及走廊的方式",
+      "偏暖原筒壁与浅色切口的粗糙度差异，顶光如何进入深处"
+    ],
+    "photos": [
+      {
+        "author": "lumoplank",
+        "title": "Cape Town architecture, Part II - 20240912 135259",
+        "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_architecture,_Part_II_-_20240912_135259.jpg",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        ],
+        "bundled": true,
+        "px": [
+          3000,
+          4000
+        ],
+        "sha256": "47fd3044371316ceeb195f7d9509c524d1039d9adbdadeaf4c63301ef2b10501",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Michael Rowe",
+        "title": "Skylights inside Zeitz MOCAA - Museum of Contermporary Art Africa",
+        "page": "https://commons.wikimedia.org/wiki/File:Skylights_inside_Zeitz_MOCAA_-_Museum_of_Contermporary_Art_Africa.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          4160,
+          3120
+        ],
+        "sha256": "c42ea25635155227eaa6259ad097b8ba1e44b3339089176731bcf646be0ae102",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "Michael Rowe",
+        "title": "Cross section of the storage shafts insdie Zeitz MOCAA - Museum of Contermporary Art Africa",
+        "page": "https://commons.wikimedia.org/wiki/File:Cross_section_of_the_storage_shafts_insdie_Zeitz_MOCAA_-_Museum_of_Contermporary_Art_Africa.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          4160,
+          3120
+        ],
+        "sha256": "d25463ecff83d23125242a235d56050407bbda0a592c2a7a8953b0d6b00420fd",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "从中层斜望中庭，近处卵形切口框住后方贯通多层的混凝土筒壁。",
+      "正仰视筒仓群和顶端玻璃，核对圆筒截面。",
+      "从下往上看筒壁厚度、切削边和楼层接点。"
+    ]
+  },
+  {
+    "id": "35",
+    "name": "丰岛美术馆",
+    "title": "Teshima Art Museum",
+    "place": "丰岛",
+    "frame": "室内",
+    "subject": "贴着低矮薄壳看椭圆天窗和地面光斑",
+    "checks": [
+      "开口左侧出画和右端收弧的位置，洞口下缘的厚度与透视",
+      "屋盖连续折回地面的弧度，暗部保留进深，不能加独立柱墙",
+      "顶光的椭圆落点与洞口错位，细小水迹、灰面亮度和树影的层次"
+    ],
+    "photos": [
+      {
+        "author": "Epiq",
+        "title": "Teshima Museum Ryue Nishizawa Rei Naito 3",
+        "page": "https://commons.wikimedia.org/wiki/File:Teshima_Museum_Ryue_Nishizawa_Rei_Naito_3.JPG",
+        "license": "CC BY-SA 3.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/3.0"
+        ],
+        "bundled": true,
+        "px": [
+          1946,
+          2595
+        ],
+        "sha256": "17eebda769d52fd6b9329aa1fb2d48be9ebe1c717fb05763fb0bfa8eefa0a2d3",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Epiq",
+        "title": "Teshima Museum Ryue Nishizawa Rei Naito 2",
+        "page": "https://commons.wikimedia.org/wiki/File:Teshima_Museum_Ryue_Nishizawa_Rei_Naito_2.JPG",
+        "license": "CC BY-SA 3.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/3.0"
+        ],
+        "bundled": true,
+        "px": [
+          2096,
+          2794
+        ],
+        "sha256": "c445aea8499adbfe2a5b1f3b25586e99d0452d73abb78afb96664aed8c7af243",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "KimonBerlin",
+        "title": "Teshima Art Museum (8797572559)",
+        "page": "https://commons.wikimedia.org/wiki/File:Teshima_Art_Museum_(8797572559).jpg",
+        "license": "CC BY-SA 2.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/2.0"
+        ],
+        "bundled": true,
+        "px": [
+          5760,
+          3840
+        ],
+        "sha256": "9673e69a9bc50a43356988d4fd200cf1ed05c8fa44fe121a7737e0a1540dc3e5",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "低机位横看大天窗，左侧被画框截断，侧后方树影与地面光斑上下呼应。",
+      "从远处看薄壳压低的高度与洞口入光。",
+      "从坡地看壳体如何落到地面，确认开口的外缘。"
+    ]
+  },
+  {
+    "id": "36",
+    "name": "卡塔尔国家博物馆",
+    "title": "National Museum of Qatar",
+    "place": "多哈",
+    "frame": "外景",
+    "subject": "沙漠玫瑰的圆盘、斜切片与深檐",
+    "checks": [
+      "上层圆盘搭接顺序、左侧支承与右上斜片尖端的位置",
+      "中部斜片切入水平盘的折线，右侧玻璃后退和水平层间的真实空隙",
+      "沙色表皮的多边形拼缝、薄挑边的高光与下方凹处的反射"
+    ],
+    "photos": [
+      {
+        "author": "Werner Bayer",
+        "title": "2024-Doha National Museum",
+        "page": "https://www.flickr.com/photos/76319087@N08/53556097505/",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        "bundled": true,
+        "px": [
+          1024,
+          768
+        ],
+        "sha256": "543186be1a5f999c25af21edb0f38176f0e142dad414b0e9305b2d88fbad4be1",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Werner Bayer",
+        "title": "2024-Doha National Museum",
+        "page": "https://www.flickr.com/photos/76319087@N08/53556097455/",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        "bundled": true,
+        "px": [
+          1024,
+          576
+        ],
+        "sha256": "0449cdfaca12b40ab3e10e6c00880ba354260801cc4f3b00e2e96a016b364ea2",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "Werner Bayer",
+        "title": "2024-Doha National Museum",
+        "page": "https://www.flickr.com/photos/76319087@N08/53555988289/",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        "bundled": true,
+        "px": [
+          1024,
+          768
+        ],
+        "sha256": "d50f4f5638b3e9375a05c1af7c2ac1e3e9ed0fa68c3b58e14ee4fc7d8f5dbd31",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "在广场仰看交叠的沙色圆盘，斜向薄片穿过水平挑檐，右侧玻璃退入阴影。",
+      "侧面看单片大悬挑的薄边、下表面与支点。",
+      "近看斜片交接处和多边形板缝的尺度。"
+    ]
+  },
+  {
+    "id": "37",
+    "name": "梅里达国立罗马艺术博物馆",
+    "title": "Museo Nacional de Arte Romano",
+    "place": "梅里达",
+    "frame": "室内",
+    "subject": "中殿的连续砖拱与高侧光",
+    "checks": [
+      "逐跨核对砖拱的起拱点、可见厚度、洞宽和远近缩减",
+      "每跨顶光开口、侧廊连通处与尽端实墙的遮挡",
+      "细长红砖、灰缝和拱券放射状砌筑，拱下明暗应逐层变化"
+    ],
+    "photos": [
+      {
+        "author": "Anual",
+        "title": "Museo Nacional de Arte Romano 2019An004",
+        "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Arte_Romano_2019An004.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          3696,
+          5544
+        ],
+        "sha256": "91d7d744e93b02fb10e949d1b6d51d3b134b1c2c83e1cc47a8a64117dc2ec3cc",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Benjamín Núñez González",
+        "title": "Museo Nacional de Arte Romano, Mérida, España, 2017",
+        "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Arte_Romano,_M%C3%A9rida,_Espa%C3%B1a,_2017.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          4000,
+          3000
+        ],
+        "sha256": "b67640212c0c50b08e16c3fa68648a4ee1347fc8cab306a5a02324c236a64165",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "Benjamín Núñez González",
+        "title": "Museo Nacional de Arte Romano (sala), Mérida, España, 2017",
+        "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Arte_Romano_(sala),_M%C3%A9rida,_Espa%C3%B1a,_2017.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          3000,
+          4000
+        ],
+        "sha256": "633cf479de1a0a37a69a08c95f823fbcd3e8621b35f95fd238213c0b491454a4",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "从中殿轴线看连续砖拱，顶部光带穿过每一跨，远端墙面封住透视。",
+      "稍退后看第一道拱和两侧侧廊入口的关系。",
+      "向侧上方看采光槽、砖墙与楼板的连接。"
+    ]
+  },
+  {
+    "id": "38",
+    "name": "旧金山圣玛丽大教堂",
+    "title": "Cathedral of Saint Mary of the Assumption",
+    "place": "旧金山",
+    "frame": "室内",
+    "subject": "跨向两侧支点的曲面屋顶和祭台",
+    "checks": [
+      "两翼混凝土曲面从中间高点落向侧窗前的细腰支座",
+      "上方三角形肋网与混凝土下缘交接，中轴悬饰和彩窗的位置",
+      "侧窗冷光、祭台暖光和长椅的透视，仰拍的完整天光十字在主图画框之外"
+    ],
+    "photos": [
+      {
+        "author": "Daderot",
+        "title": "Saint Mary of the Assumption - San Francisco, CA - 05",
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_-_San_Francisco,_CA_-_05.jpg",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        ],
+        "bundled": true,
+        "px": [
+          3886,
+          2186
+        ],
+        "sha256": "3bde77d5cab3d015443c9b9a8bf6414c4d50925cb10a19f00638debcd9d168f5",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Daderot",
+        "title": "Saint Mary of the Assumption - San Francisco, CA - 08",
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_-_San_Francisco,_CA_-_08.jpg",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        ],
+        "bundled": true,
+        "px": [
+          2137,
+          3799
+        ],
+        "sha256": "fce00215903fd877d04552d02c731704d9c028ab21a808722daefee4aad4840c",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "Daderot",
+        "title": "Saint Mary of the Assumption - San Francisco, CA - 09",
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_-_San_Francisco,_CA_-_09.jpg",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        ],
+        "bundled": true,
+        "px": [
+          4032,
+          2268
+        ],
+        "sha256": "3a2a175415a489e8c8c0403dbf060ab49c0cc05a7b948ce4a976de72c8727fc6",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "从中殿正视祭台，让两边落地支座、上方三角格和中轴悬饰同时入画。",
+      "仰看十字形彩色天光和三角肋网的交会。",
+      "近看一侧混凝土支座收腰、落地和背后透亮的玻璃。"
+    ]
+  },
+  {
+    "id": "39",
+    "name": "东京圣玛丽大教堂",
+    "title": "St. Mary's Cathedral, Tokyo",
+    "place": "东京",
+    "frame": "外景",
+    "subject": "正面银色双曲面和竖向玻璃缝",
+    "checks": [
+      "中央竖窗的高宽比、双尖端高度与两侧外翼的相对轮廓",
+      "银色曲面由底部外展向中轴收窄，端墙厚度和门洞退距",
+      "金属竖缝与亮暗渐变、黑色窗格和混凝土基座的受光差异"
+    ],
+    "photos": [
+      {
+        "author": "Kakidai",
+        "title": "2018 St. Mary's Cathedral, Tokyo 3",
+        "page": "https://commons.wikimedia.org/wiki/File:2018_St._Mary%27s_Cathedral,_Tokyo_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          2500,
+          1649
+        ],
+        "sha256": "37f65fb36f2bfc1c4dcdbff1518cdc2dbc5a684f06971f7d114ca29c9e475241",
+        "file": "target.jpg"
+      },
+      {
+        "author": "Kakidai",
+        "title": "2018 St. Mary's Cathedral Tokyo 1",
+        "page": "https://commons.wikimedia.org/wiki/File:2018_St._Mary%27s_Cathedral_Tokyo_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "terms": [
+          "https://creativecommons.org/licenses/by-sa/4.0"
+        ],
+        "bundled": true,
+        "px": [
+          2500,
+          1708
+        ],
+        "sha256": "a3a6f415de1b64868f787e9cce14a66662acd60e5f81da30f70eddf77cad5fdf",
+        "file": "ref1.jpg"
+      },
+      {
+        "author": "Daderot",
+        "title": "St. Mary's Cathedral, Tokyo - DSC07746",
+        "page": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_Cathedral,_Tokyo_-_DSC07746.JPG",
+        "license": "CC0",
+        "terms": [
+          "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        ],
+        "bundled": true,
+        "px": [
+          5472,
+          3648
+        ],
+        "sha256": "01165d62f2b447123af23269014e5e72f49bd0399e49dd61c475d412959d35fb",
+        "file": "ref2.jpg"
+      }
+    ],
+    "views": [
+      "正对入口仰看，两片银色曲面沿深色竖窗抬起，远侧双翼向左右展开。",
+      "斜看入口台阶、厚墙端头与曲面转折。",
+      "再退后观察独立钟塔与主堂的间距，主图画外不必加塔。"
     ]
   }
 ]

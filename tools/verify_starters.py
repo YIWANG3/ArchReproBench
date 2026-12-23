@@ -1,6 +1,6 @@
 """Blender-side checks for the published starters. Read only, optional comparison root."""
 from pathlib import Path
-import sys
+import sys,json
 import bpy
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -21,8 +21,9 @@ def load(path):
                          tuple(tuple(p.vertices) for p in ob.data.polygons))
     return values
 
-for index in range(1,31):
+ids=[int(r["id"]) for r in json.loads((ROOT/"catalog.json").read_text())]
+for index in ids:
     path=Path('inputs')/f'{index:02}'/'starter.blend'
     data=load(ROOT/path)
     if ARGS:assert data==load(Path(ARGS[0])/path),path
-print('Verified 30 mesh-only Blender starters'+(' and matched transforms, vertices and faces' if ARGS else ''))
+print(f'Verified {len(ids)} mesh-only Blender starters'+(' and matched transforms, vertices and faces' if ARGS else ''))

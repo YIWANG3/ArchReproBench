@@ -21,7 +21,7 @@ button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
 .tools{border-top:1px solid var(--rule);padding:14px 0 21px}.filters{gap:21px;font-size:14px}
 input{height:34px;border-bottom:1px solid #4b5055;min-width:210px;font-size:14px}
 #wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:27px 19px}
-.tile{text-align:left;display:block;min-width:0}.tile img{display:block;aspect-ratio:1.55;width:100%;object-fit:cover;background:#222}
+.tile{text-align:left;display:block;min-width:0;align-self:start}.tile img{display:block;aspect-ratio:1.55;width:100%;object-fit:contain;background:#0b0c0e}
 .tile:hover img{filter:brightness(1.1)}.tile:hover b{color:var(--gold)}.tile .row{padding:10px 0 3px;gap:3px;align-items:baseline}
 .tile .title{font-size:clamp(15px,1.22vw,20px)}.num{color:var(--gold);font:13px var(--mono);margin-right:9px}.tile .muted{font-size:13px}.tile .city{font-size:12px;color:var(--sub)}
 [hidden]{display:none!important}body:has(dialog[open]){overflow:hidden}
@@ -29,10 +29,10 @@ dialog{color:var(--ink);background:#17191c;width:min(96vw,1600px);max-width:98vw
 dialog::backdrop{background:#000c}dialog .row.top{position:sticky;top:0;z-index:2;background:#17191c;padding:13px 22px;border-bottom:1px solid var(--rule)}
 .controls{gap:18px}.controls button{font-size:21px;min-width:32px;color:#ccd1d3}
 .inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,27%);gap:24px;padding:20px 22px 24px}aside{padding-right:4px}
-.stage{display:block;background:#0e0f11}.stage img{object-fit:contain;display:block;width:100%;height:clamp(300px,55vh,860px)}.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
-.thumbs img{display:block;object-fit:cover;width:100%;height:clamp(60px,10vh,120px)}.thumbs button{color:#bbc1c6;text-align:left;font-size:13px;padding:3px;border:1px solid transparent}
+.stage{display:block;background:#0e0f11}.stage img{object-fit:contain;display:block;width:100%;height:clamp(300px,51vh,860px)}.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.thumbs img{display:block;object-fit:contain;background:#0e0f11;width:100%;height:clamp(60px,10vh,120px)}.thumbs button{color:#bbc1c6;text-align:left;font-size:13px;padding:3px;border:1px solid transparent}
 .thumbs button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}.thumbs span{display:block;padding:5px 4px 2px}
-.subbar{color:var(--sub);font-size:13px;margin:10px 0;gap:5px}.subbar span{overflow-wrap:anywhere}
+#description{font-size:14px;margin:10px 0 0;color:#ebe6dc}#description strong{color:var(--gold);font-weight:500}.subbar{color:var(--sub);font-size:13px;margin:10px 0;gap:5px}.subbar span{overflow-wrap:anywhere}
 aside h2{margin:6px 0 5px}aside p,aside li{font-size:14px}aside ol{padding-left:1.3em}aside li{margin:8px 0}
 hr{height:1px;border:none;background:var(--rule);margin:20px 0}.download a,.action{display:inline-block;color:#131415;background:var(--gold);padding:9px 13px;text-decoration:none;font-weight:500;font-size:14px}
 .download a:nth-child(2){background:#d7d8d7}.download{gap:8px}.download a:hover,.action:hover{background:white}
@@ -49,7 +49,7 @@ table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:
 <nav aria-label="页面"><button data-section="archive">建筑题库</button><button data-section="demo">审片示例</button><button data-section="rules">评分与进度</button></nav></header>
 <main>
 <section id="archive">
-<div class="intro"><div><h1>建筑复刻基准</h1><p>同一组实拍，分别从零建模和从白模起步。每座建筑只考一个主机位。</p></div>
+<div class="intro"><div><h1>建筑复刻基准</h1><p>下方每张照片都是要复刻的完整画幅。点开可看两张辅助实拍、机位说明和白模。</p></div>
 <div class="nums"><div><span id="casecount"></span><small>座建筑</small></div><div><span id="photocount"></span><small>张实拍</small></div><div><span id="packcount"></span><small>份配对题包</small></div><div><span id="counter">—</span><small>已记录 / 计划</small></div></div></div>
 <div class="tools"><div class="filters"><button data-frame="全部">全部</button><button data-frame="外景">外景</button><button data-frame="室内">室内</button><button data-frame="庭院">庭院</button><small id="matches" aria-live="polite"></small></div><input id="search" type="search" placeholder="编号、建筑、城市或构造" aria-label="搜索建筑"></div>
 <div id="wall"></div><p id="empty" hidden>没有匹配的题目。<button class="gold" id="reset">清空筛选</button></p>
@@ -68,16 +68,16 @@ table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:
 <div id="weights" class="sheet" style="margin:20px 0"></div>
 <h2>试跑进度</h2><p class="note">按建筑等权，各组集齐本题集的全部建筑才显示均分。确认失败计 0 分，未跑或待复核保留为空。白模增益为同一建筑的白模分减从零分，再取平均。</p>
 <div class="results"><table><thead><tr><th>参测代理</th><th>从零进度</th><th>从零均分</th><th>白模进度</th><th>白模均分</th><th>白模增益</th></tr></thead><tbody id="results"></tbody></table></div>
-<p class="note">这里是本地生成的进度快照。<a id="csv" href="summary-public27.csv">导出 CSV</a>　<a href="manifest.csv">题包校验表</a></p>
+<p class="note">这里是本地生成的进度快照。<a id="csv" href="summary-public22-v1.csv">导出 CSV</a>　<a href="manifest.csv">题包校验表</a></p>
 </section>
 </main>
-<footer><span><a href="CASES.md">全部 30 题</a>　·　按图核对署名和许可　·　白模为估算体量</span><div><a href="CREDITS.md">图片来源</a>　<a href="README.md">使用说明</a></div></footer>
+<footer><span><a href="CASES.md">全部 24 题</a>　·　按图核对署名和许可　·　白模为估算体量</span><div><a href="CREDITS.md">图片来源</a>　<a href="README.md">使用说明</a></div></footer>
 <dialog id="detail"><div class="row top"><span class="eyebrow" id="number"></span><div class="controls"><button id="prev" aria-label="上一题">←</button><button id="next" aria-label="下一题">→</button><button id="close" aria-label="关闭">×</button></div></div>
-<div class="inside"><div><a class="stage" target="_blank" rel="noopener" id="open"><img id="focus" alt=""></a><div class="subbar"><span id="credit"></span><a id="source" target="_blank" rel="noopener"></a></div><div id="options" class="thumbs"></div></div>
+<div class="inside"><div><a class="stage" target="_blank" rel="noopener" id="open"><img id="focus" alt=""></a><p id="description" aria-live="polite"></p><div class="subbar"><span id="credit"></span><a id="source" target="_blank" rel="noopener"></a></div><div id="options" class="thumbs"></div></div>
 <aside><span class="eyebrow" id="where"></span><h2 id="name"></h2><div class="muted" id="english"></div><p id="subject"></p><hr>
 <div class="eyebrow">本题检查位置</div><ol id="checks"></ol><hr>
 <div class="download"><a id="scratch" download>从零建模 ↓</a><a id="white" download>提供白模 ↓</a></div>
-<p class="muted">两包中的实拍和任务书完全相同。白模组多一个 .blend 文件。点大图可看原尺寸。</p><p><a id="prompt" target="_blank" rel="noopener">裁判提示词</a>　<a id="model" download>单独下载白模</a></p>
+<p class="muted">只复刻主图。两份题包仅相差一份白模。点击大图查看原尺寸。</p><p><a id="brief" target="_blank" rel="noopener">任务书</a>　<a id="prompt" target="_blank" rel="noopener">裁判提示词</a>　<a id="model" download>单独下载白模</a></p>
 </aside></div></dialog>
 <script>
 const data=__BENCH__;
@@ -87,11 +87,11 @@ const makeImage=(r,j)=>j===3?'previews/'+r.id+'.jpg':'inputs/'+r.id+'/'+r.photos
 $('suite').textContent='0.1　/　'+data.suite;
 $('casecount').textContent=all.length;$('photocount').textContent=all.length*3;$('packcount').textContent=all.length*2;
 $('csv').href='summary-'+data.suite+'.csv';
-const titles=['主机位','辅助 01','辅助 02','白模预览'];
+const titles=['复刻主图','辅助 01','辅助 02','白模预览'];
 let results=all,filter='全部',current=null;
 function list(){
  const term=$('search').value.toLowerCase().trim();
- results=all.filter(r=>(filter==='全部'||r.frame===filter)&&[r.id,r.title,r.place,r.name,r.subject,...r.checks].join(' ').toLowerCase().includes(term));
+ results=all.filter(r=>(filter==='全部'||r.frame===filter)&&[r.id,r.title,r.place,r.name,r.subject,...r.views,...r.checks,({17:'龙西美术馆',19:'Ocules',20:'埃克塞特',21:'哈尔滨歌剧院'})[r.id]||''].join(' ').toLowerCase().includes(term));
  many('[data-frame]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.frame===filter));
  $('matches').textContent=results.length+' 座';$('empty').hidden=!!results.length;
  $('wall').innerHTML=results.map(r=>'<button class="tile" data-id="'+r.id+'"><img loading="lazy" alt="'+esc(r.name)+'实拍" src="'+makeImage(r,0)+'"><div class="row"><b class="title"><span class="num">'+r.id+'</span>'+esc(r.name)+'</b><span class="city">'+r.frame+'</span></div><div class="muted">'+esc(r.subject)+'</div></button>').join('');
@@ -100,6 +100,7 @@ function list(){
 function focusImage(r,j){
  const src=makeImage(r,j),p=r.photos[j];
  $('focus').src=src;$('focus').alt=r.name+' '+titles[j];$('open').href=src;
+ $('description').innerHTML='<strong>'+titles[j]+'　</strong>'+esc(p?r.views[j]:'仅示意体量。机位、开口、材料和灯光需要由参测者核对并完成。');
  $('credit').textContent=p?p.px.join(' × ')+'　'+p.author+' · '+p.license:'初始体量　·　预览相机和光源未写入白模';
  $('source').href=p?p.page:src;$('source').textContent=p?'实拍来源 ↗':'预览原图 ↗';
  many('#options button').forEach((b,k)=>b.setAttribute('aria-pressed',j===k));
@@ -107,9 +108,10 @@ function focusImage(r,j){
 function show(r){
  current=r;
  $('number').textContent='CASE　'+r.id+'　·　'+data.suite;$('name').textContent=r.name;$('english').textContent=r.title;
- $('subject').textContent=r.subject;$('where').textContent=r.place+'　/　'+r.frame;
+ $('subject').textContent=r.subject+(r.photos[0].bundled?'':'　·　仅限本地');$('where').textContent=r.place+'　/　'+r.frame;
  $('checks').innerHTML=r.checks.map(s=>'<li>'+esc(s)+'</li>').join('');
  for(const t of ['white','scratch'])$(t).href='packs/'+r.id+'-'+t+'.zip';
+ $('brief').href='tasks/'+r.id+'.md';
  $('model').href='inputs/'+r.id+'/starter.blend';$('prompt').href='judges/'+r.id+'.md';
  $('options').innerHTML=titles.map((t,j)=>'<button><img alt="" src="'+makeImage(r,j)+'"><span>'+t+'</span></button>').join('');
  many('#options button').forEach((b,j)=>b.onclick=()=>focusImage(r,j));focusImage(r,0);
