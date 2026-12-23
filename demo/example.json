@@ -1,0 +1,12 @@
+{
+  "scores": {"form":2,"construction":0,"depth":2,"materials":0,"light":1,"camera":2},
+  "evidence": {
+    "form":"target 的双翼向海收束，clay 有两列相间的退台，但通道显得过高，中央水渠消失。",
+    "construction":"ref1 和 ref2 可见木窗、悬挑开口和落地支承，main 两侧仅有连续实墙，完全未表达这些构件。",
+    "depth":"left 和 right 中近端墙角相对远端有明确位移，但露出的墙间没有窗洞、楼板和回廊进深。",
+    "materials":"main 的铺地、侧翼和前缘灰度接近，没有 target 所见的木板、混凝土分缝和水面波纹。",
+    "light":"target 的右侧地坪有斜向光带，main 仅上沿局部受光，地面没有相应投影和天空反射。",
+    "camera":"main 的中轴居中，但地面与远端交线偏高，前景两侧台阶和海平线均未交代。"
+  },
+  "review": []
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Cache-Control" content="no-store">
+<title>ArchReproBench · 建筑复刻基准</title>
+<style>
+:root{color-scheme:dark;--bg:#111214;--ink:#f0eee9;--sub:#a2a7ad;--rule:#333639;--gold:#e7c28f;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:"SF Mono",Menlo,monospace}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,"PingFang SC",sans-serif;margin:0}main,header,footer{width:93%;max-width:1740px;margin:auto}
+header,nav,.row,.filters,.tools,footer,.download,.controls,.subbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,footer,.tools,.subbar{justify-content:space-between}header{border-bottom:1px solid var(--rule);padding:20px 0 16px}footer{border-top:1px solid var(--rule);margin-top:44px;padding:20px 0 40px;color:var(--sub);font-size:13px}
+b{font-weight:550}p{margin:10px 0}button,input{color:inherit;border:0;background:transparent;font:inherit;padding:0}
+button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:var(--gold);text-underline-offset:5px;text-decoration-color:#8b7050}a:hover{text-decoration-color:currentColor}
+h1,h2,h3{font-family:var(--serif);margin:0;font-weight:500;line-height:1.28}h1{font-size:clamp(30px,3.25vw,52px);letter-spacing:.04em}h2{font-size:26px}h3{font-size:20px}
+.mono,small,.eyebrow{font:12px/1.55 var(--mono);letter-spacing:.05em}small,.muted{color:var(--sub)}.gold,.eyebrow{color:var(--gold)}.eyebrow{letter-spacing:.14em;text-transform:uppercase}
+.brand{font:22px var(--serif);letter-spacing:.15em}.brand span{margin-left:14px;font:12px var(--mono);color:var(--sub)}
+nav{gap:26px}nav button,.filters button{color:var(--sub);padding:4px 0;border-bottom:1px solid transparent}
+nav button:hover,.filters button:hover,.controls button:hover{color:white}
+button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.intro{margin:36px 0 30px;display:flex;gap:18px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}.intro p{color:var(--sub);margin-bottom:0}
+.nums{display:flex;gap:clamp(18px,3.2vw,62px)}.nums span{font:clamp(25px,2.2vw,37px)/1.4 var(--mono);display:block}.nums small{font-size:13px}
+.tools{border-top:1px solid var(--rule);padding:14px 0 21px}.filters{gap:21px;font-size:14px}
+input{height:34px;border-bottom:1px solid #4b5055;min-width:210px;font-size:14px}
+#wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:27px 19px}
+.tile{text-align:left;display:block;min-width:0}.tile img{display:block;aspect-ratio:1.55;width:100%;object-fit:cover;background:#222}
+.tile:hover img{filter:brightness(1.1)}.tile:hover b{color:var(--gold)}.tile .row{padding:10px 0 3px;gap:3px;align-items:baseline}
+.tile .title{font-size:clamp(15px,1.22vw,20px)}.num{color:var(--gold);font:13px var(--mono);margin-right:9px}.tile .muted{font-size:13px}.tile .city{font-size:12px;color:var(--sub)}
+[hidden]{display:none!important}body:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);background:#17191c;width:min(96vw,1600px);max-width:98vw;max-height:96vh;padding:0;border:1px solid #45484a;margin:auto}
+dialog::backdrop{background:#000c}dialog .row.top{position:sticky;top:0;z-index:2;background:#17191c;padding:13px 22px;border-bottom:1px solid var(--rule)}
+.controls{gap:18px}.controls button{font-size:21px;min-width:32px;color:#ccd1d3}
+.inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,27%);gap:24px;padding:20px 22px 24px}aside{padding-right:4px}
+.stage{display:block;background:#0e0f11}.stage img{object-fit:contain;display:block;width:100%;height:clamp(300px,55vh,860px)}.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.thumbs img{display:block;object-fit:cover;width:100%;height:clamp(60px,10vh,120px)}.thumbs button{color:#bbc1c6;text-align:left;font-size:13px;padding:3px;border:1px solid transparent}
+.thumbs button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}.thumbs span{display:block;padding:5px 4px 2px}
+.subbar{color:var(--sub);font-size:13px;margin:10px 0;gap:5px}.subbar span{overflow-wrap:anywhere}
+aside h2{margin:6px 0 5px}aside p,aside li{font-size:14px}aside ol{padding-left:1.3em}aside li{margin:8px 0}
+hr{height:1px;border:none;background:var(--rule);margin:20px 0}.download a,.action{display:inline-block;color:#131415;background:var(--gold);padding:9px 13px;text-decoration:none;font-weight:500;font-size:14px}
+.download a:nth-child(2){background:#d7d8d7}.download{gap:8px}.download a:hover,.action:hover{background:white}
+.pairs,.sheet{display:grid;grid-template-columns:1fr 1fr;gap:22px}.sheet{gap:12px 42px}
+figure{margin:0;min-width:0}figure img{width:100%;display:block}figcaption{color:var(--sub);margin-top:6px;font-size:14px}
+.eval{border-top:1px solid var(--rule);padding:16px 0}.eval p{color:#c1c5c9;font-size:14px}.eval .mono{color:var(--gold);font-size:16px}
+.step{padding:18px 0;border-top:1px solid var(--rule);display:flex;gap:22px;align-items:baseline}.step span{min-width:7em}.step p{margin:0;color:#ced1d5}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:12px 8px;border-bottom:1px solid var(--rule);font-weight:400}th{color:var(--sub)}td:first-child,th:first-child{text-align:left}.results{overflow:auto}.note{color:var(--sub);font-size:14px;margin:15px 0 28px}
+@media(max-width:1150px){#wall{grid-template-columns:repeat(3,minmax(0,1fr))}.inside{gap:16px;padding:16px}}
+@media(max-width:860px){#wall{grid-template-columns:repeat(2,minmax(0,1fr))}.inside,.sheet{grid-template-columns:minmax(0,1fr)}.stage img{height:42vh}.intro{margin:22px 0}dialog .row.top{padding:10px 14px}.controls{gap:8px}.brand span{display:none}}
+@media(max-width:580px){body{font-size:14px}header{padding:14px 0}.intro h1{font-size:31px}.pairs,#wall{grid-template-columns:1fr}nav{gap:14px}.tools{padding:12px 0}.filters{gap:14px}input{width:100%}.nums{width:100%;justify-content:space-between}.nums small{font-size:11px}.thumbs{gap:4px}.thumbs img{height:52px}.thumbs span{font-size:12px}.stage img{height:35vh}dialog .row.top{font-size:13px}.step{gap:8px}.inside{padding:10px}.eval{padding:12px 0}.results table{min-width:490px}}
+</style></head>
+<body><header><div class="brand">ArchReproBench<span id="suite">3D BENCHMARK　0.1</span></div>
+<nav aria-label="页面"><button data-section="archive">建筑题库</button><button data-section="demo">审片示例</button><button data-section="rules">评分与进度</button></nav></header>
+<main>
+<section id="archive">
+<div class="intro"><div><h1>建筑复刻基准</h1><p>同一组实拍，分别从零建模和从白模起步。每座建筑只考一个主机位。</p></div>
+<div class="nums"><div><span id="casecount"></span><small>座建筑</small></div><div><span id="photocount"></span><small>张实拍</small></div><div><span id="packcount"></span><small>份配对题包</small></div><div><span id="counter">—</span><small>已记录 / 计划</small></div></div></div>
+<div class="tools"><div class="filters"><button data-frame="全部">全部</button><button data-frame="外景">外景</button><button data-frame="室内">室内</button><button data-frame="庭院">庭院</button><small id="matches" aria-live="polite"></small></div><input id="search" type="search" placeholder="编号、建筑、城市或构造" aria-label="搜索建筑"></div>
+<div id="wall"></div><p id="empty" hidden>没有匹配的题目。<button class="gold" id="reset">清空筛选</button></p>
+</section>
+<section id="demo" hidden>
+<div class="intro"><div><h1>一份审片包里有什么</h1><p>03　索尔克研究所　·　流程演示。用未精修的白模加相机和灯光，示范怎样识别遗漏。</p></div><a href="demo/probe-03/JUDGE.md">查看本题裁判提示词</a></div>
+<div class="pairs" id="example"></div>
+<div class="intro"><div><h2>评分格式示例</h2><p>仅演示证据和计分。未盲评，未记入正式成绩。</p></div><span class="gold" id="exampleScore"></span></div>
+<div id="evidence" class="sheet"></div><a href="demo/example.json">查看示例 JSON</a>
+</section>
+<section id="rules" hidden>
+<div class="intro"><div><h1>匿名评测</h1><p>建模代理只收到一份题包。裁判只看七张图和本题提示词。</p></div><a href="README.md">运行说明</a></div>
+<div class="step"><span class="gold">01　建模</span><p>三张实拍和相同的任务书，白模组额外收到可编辑的体量。独立会话，限时 30 分钟，离线制作无人空镜。提交可复渲的 scene.blend。</p></div>
+<div class="step"><span class="gold">02　复渲</span><p>统一用 Blender Cycles 生成主图、灰模、左移和右移图。左右视图用来检查视差和遮挡，辅助实拍只佐证结构与材料。</p></div>
+<div class="step"><span class="gold">03　审片</span><p>固定同一多模态裁判和参数。六项各给 0 至 4 整数分，并写出画面位置和证据。分项得分为权重乘以分数再除以 4，满分 100。</p></div>
+<div id="weights" class="sheet" style="margin:20px 0"></div>
+<h2>试跑进度</h2><p class="note">按建筑等权，各组集齐本题集的全部建筑才显示均分。确认失败计 0 分，未跑或待复核保留为空。白模增益为同一建筑的白模分减从零分，再取平均。</p>
+<div class="results"><table><thead><tr><th>参测代理</th><th>从零进度</th><th>从零均分</th><th>白模进度</th><th>白模均分</th><th>白模增益</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="note">这里是本地生成的进度快照。<a id="csv" href="summary-public10.csv">导出 CSV</a>　<a href="manifest.csv">题包校验表</a></p>
+</section>
+</main>
+<footer><span><a href="CASES.md">全部 30 题</a>　·　按图核对署名和许可　·　白模为估算体量</span><div><a href="CREDITS.md">图片来源</a>　<a href="README.md">使用说明</a></div></footer>
+<dialog id="detail"><div class="row top"><span class="eyebrow" id="number"></span><div class="controls"><button id="prev" aria-label="上一题">←</button><button id="next" aria-label="下一题">→</button><button id="close" aria-label="关闭">×</button></div></div>
+<div class="inside"><div><a class="stage" target="_blank" rel="noopener" id="open"><img id="focus" alt=""></a><div class="subbar"><span id="credit"></span><a id="source" target="_blank" rel="noopener"></a></div><div id="options" class="thumbs"></div></div>
+<aside><span class="eyebrow" id="where"></span><h2 id="name"></h2><div class="muted" id="english"></div><p id="subject"></p><hr>
+<div class="eyebrow">本题检查位置</div><ol id="checks"></ol><hr>
+<div class="download"><a id="scratch" download>从零建模 ↓</a><a id="white" download>提供白模 ↓</a></div>
+<p class="muted">两包中的实拍和任务书完全相同。白模组多一个 .blend 文件。点大图可看原尺寸。</p><p><a id="prompt" target="_blank" rel="noopener">裁判提示词</a>　<a id="model" download>单独下载白模</a></p>
+</aside></div></dialog>
+<script>
+const data=__BENCH__;
+const $=id=>document.getElementById(id), many=s=>[...document.querySelectorAll(s)], all=data.cases;
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const makeImage=(r,j)=>j===3?'previews/'+r.id+'.jpg':'inputs/'+r.id+'/'+r.photos[j].file;
+$('suite').textContent='0.1　/　'+data.suite;
+$('casecount').textContent=all.length;$('photocount').textContent=all.length*3;$('packcount').textContent=all.length*2;
+$('csv').href='summary-'+data.suite+'.csv';
+const titles=['主机位','辅助 01','辅助 02','白模预览'];
+let results=all,filter='全部',current=null;
+function list(){
+ const term=$('search').value.toLowerCase().trim();
+ results=all.filter(r=>(filter==='全部'||r.frame===filter)&&[r.id,r.title,r.place,r.name,r.subject,...r.checks].join(' ').toLowerCase().includes(term));
+ many('[data-frame]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.frame===filter));
+ $('matches').textContent=results.length+' 座';$('empty').hidden=!!results.length;
+ $('wall').innerHTML=results.map(r=>'<button class="tile" data-id="'+r.id+'"><img loading="lazy" alt="'+esc(r.name)+'实拍" src="'+makeImage(r,0)+'"><div class="row"><b class="title"><span class="num">'+r.id+'</span>'+esc(r.name)+'</b><span class="city">'+r.frame+'</span></div><div class="muted">'+esc(r.subject)+'</div></button>').join('');
+ many('.tile').forEach(b=>b.onclick=()=>location.hash=b.dataset.id);
+}
+function focusImage(r,j){
+ const src=makeImage(r,j),p=r.photos[j];
+ $('focus').src=src;$('focus').alt=r.name+' '+titles[j];$('open').href=src;
+ $('credit').textContent=p?p.px.join(' × ')+'　'+p.author:'初始体量　·　预览相机和光源未写入白模';
+ $('source').href=p?p.page:src;$('source').textContent=p?'实拍来源 ↗':'预览原图 ↗';
+ many('#options button').forEach((b,k)=>b.setAttribute('aria-pressed',j===k));
+}
+function show(r){
+ current=r;
+ $('number').textContent='CASE　'+r.id+'　·　'+data.suite;$('name').textContent=r.name;$('english').textContent=r.title;
+ $('subject').textContent=r.subject;$('where').textContent=r.place+'　/　'+r.frame;
+ $('checks').innerHTML=r.checks.map(s=>'<li>'+esc(s)+'</li>').join('');
+ for(const t of ['white','scratch'])$(t).href='packs/'+r.id+'-'+t+'.zip';
+ $('model').href='inputs/'+r.id+'/starter.blend';$('prompt').href='judges/'+r.id+'.md';
+ $('options').innerHTML=titles.map((t,j)=>'<button><img alt="" src="'+makeImage(r,j)+'"><span>'+t+'</span></button>').join('');
+ many('#options button').forEach((b,j)=>b.onclick=()=>focusImage(r,j));focusImage(r,0);
+ if(!$('detail').open)$('detail').showModal();$('detail').scrollTop=0;
+}
+function move(step){
+ let seq=results.includes(current)?results:all;
+ location.hash=seq[(seq.indexOf(current)+step+seq.length)%seq.length].id;
+}
+function hide(){if($('detail').open)$('detail').close();history.replaceState(null,'','#archive')}
+function route(){
+ const h=location.hash.slice(1),r=all.find(o=>o.id===h),id=['demo','rules'].includes(h)?h:'archive';
+ many('main>section').forEach(s=>s.hidden=s.id!==id);
+ many('[data-section]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.section===id));
+ if(r)show(r);else if($('detail').open)$('detail').close();
+}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('close').onclick=hide;
+$('detail').oncancel=e=>{e.preventDefault();hide()};
+$('detail').onkeydown=e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)};
+$('search').oninput=list;$('reset').onclick=()=>{filter='全部';$('search').value='';list()};
+many('[data-frame]').forEach(b=>b.onclick=()=>{filter=b.dataset.frame;list()});
+many('[data-section]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.section;window.scrollTo(0,0)});
+$('counter').textContent=data.summary.reduce((n,r)=>n+Number(r.scratch_n)+Number(r.white_n),0)+'/'+data.total;
+$('results').innerHTML=data.summary.map(r=>'<tr>'+[r.agent,r.scratch_n+'/'+all.length,r.scratch||'—',r.white_n+'/'+all.length,r.white||'—',r.delta||'—'].map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('');
+for (const [k,[w,t,h]] of Object.entries(data.rubric)){
+ for(const where of ['weights','evidence']){
+ const demo=where==='evidence';
+ $(where).innerHTML+='<div class="eval"><div class="row"><h3>'+t+'</h3><span class="mono">'+(demo?data.demo.scores[k]+' / 4':w+'%')+'</span></div><p>'+esc(demo?data.demo.evidence[k]:h)+'</p></div>';
+ }}
+$('exampleScore').textContent=data.points+' / 100';
+$('example').innerHTML=[['target.jpg','目标实拍'],['main.png','主机位复渲'],['ref1.jpg','辅助实拍 01'],['ref2.jpg','辅助实拍 02'],['left.png','左移'],['right.png','右移'],['clay.png','灰模检查']].map(([f,t])=>'<figure><a target="_blank" rel="noopener" href="demo/probe-03/'+f+'"><img loading="lazy" src="demo/probe-03/'+f+'" alt="'+t+'"></a><figcaption>'+t+'</figcaption></figure>').join('');
+list();window.onhashchange=route;route();
+</script></body></html>
