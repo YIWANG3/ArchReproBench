@@ -3,7 +3,7 @@ const {pathToFileURL,fileURLToPath}=require('node:url')
 const {chromium}=require('playwright-core')
 const gallery=pathToFileURL(path.resolve(__dirname,'index.html')).href
 const catalog=JSON.parse(fs.readFileSync(path.resolve(__dirname,'catalog.json'),'utf8'))
-const subset=process.env.ARCHREPRO_SUITE==='public10'||(!process.env.ARCHREPRO_SUITE&&!catalog.every(r=>r.photos.every(p=>fs.existsSync(path.join(__dirname,'inputs',r.id,p.file)))))
+const subset=process.env.ARCHREPRO_SUITE==='public27'||(!process.env.ARCHREPRO_SUITE&&!catalog.every(r=>r.photos.every(p=>fs.existsSync(path.join(__dirname,'inputs',r.id,p.file)))))
 const active=catalog.filter(r=>!subset||r.photos.every(p=>p.bundled))
 fs.mkdirSync(path.join(__dirname,'work'),{recursive:true})
 const errors=[]

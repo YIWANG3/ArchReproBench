@@ -21,14 +21,15 @@ assert list(ALL_CASES)==[f"{i:02}" for i in range(1,31)]
 assert sum(v[0] for v in RUBRIC.values())==100
 
 PUBLIC={i:r for i,r in ALL_CASES.items() if all(p["bundled"] for p in r["photos"])}
-assert len(PUBLIC)==10 and sum(p["bundled"] for r in ALL_CASES.values() for p in r["photos"])==38
+assert set(ALL_CASES)-set(PUBLIC)=={"16","17","21"}
+assert sum(p["bundled"] for r in ALL_CASES.values() for p in r["photos"])==81
 available=all((ROOT/"inputs"/i/p["file"]).is_file() for i,r in ALL_CASES.items() for p in r["photos"])
-SUITE=os.environ.get("ARCHREPRO_SUITE","full30" if available else "public10")
-if SUITE not in ("full30","public10"):
-    raise ValueError("ARCHREPRO_SUITE must be public10 or full30")
-CATALOG=ALL_CASES if SUITE=="full30" else PUBLIC
-if not available and SUITE=="full30":
-    raise FileNotFoundError("full30 requires all 90 exact references. Use public10 for the public pilot.")
+SUITE=os.environ.get("ARCHREPRO_SUITE","full30-v2" if available else "public27")
+if SUITE not in ("full30-v2","public27"):
+    raise ValueError("ARCHREPRO_SUITE must be public27 or full30-v2")
+CATALOG=ALL_CASES if SUITE=="full30-v2" else PUBLIC
+if not available and SUITE=="full30-v2":
+    raise FileNotFoundError("full30-v2 requires all 90 exact references. Use public27 for the public pilot.")
 TRIAL_COUNT=len(CATALOG)*len(AGENTS)*len(TRACKS)
 
 def resolution(r):
@@ -54,7 +55,8 @@ def credits(r):
     lines=["# "+r["id"]+" · "+r["title"],"","各图沿用来源页的署名和许可。收录的图片保留来源网站所提供版本，未进行内容编辑。来源链接仅供署名，参测时不得联网。",""]
     for p in r["photos"]:
         status="随库提供" if p["bundled"] else "仅列来源"
-        lines.append(f"- {status} · [{p['file']}](<{p['page']}>) · {p['author']} · {p['license']}"+ "".join(f" [许可]({x})" for x in p['terms']))
+        title=" · "+p["title"] if p.get("title") else ""
+        lines.append(f"- {status} · [{p['file']}](<{p['page']}>)" + title + f" · {p['author']} · {p['license']}"+ "".join(f" [许可]({x})" for x in p['terms']))
     return "\n".join(lines)+"\n"
 
 def judge(r):

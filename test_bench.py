@@ -1,5 +1,5 @@
 """Offline checks. No test vote is written to the actual registry."""
-import copy,io,unittest,zipfile,tempfile,contextlib
+import copy,csv,io,unittest,zipfile,tempfile,contextlib
 from types import SimpleNamespace
 from unittest.mock import patch
 import score
@@ -40,6 +40,35 @@ class BenchTests(unittest.TestCase):
             for p in r['photos']:
                 if p['bundled']:
                     self.assertEqual(score.sha(ROOT/'inputs'/i/p['file']),p['sha256'])
+
+    def test_public_export(self):
+        # Use all 60 manifest rows even when only public photos are installed.
+        import pack
+        with (ROOT/'release.csv').open(encoding='utf-8',newline='') as f:
+            header,*rows=csv.reader(f)
+        self.assertEqual(set(ALL_CASES)-set(PUBLIC),{'16','17','21'})
+        with tempfile.TemporaryDirectory() as tmp,contextlib.redirect_stdout(io.StringIO()):
+            dst=Path(tmp)
+            (dst/'packs').mkdir()
+            for i in PUBLIC:
+                for t in TRACKS:
+                    name=f'{i}-{t}.zip'
+                    (dst/'packs'/name).symlink_to(ROOT/'packs'/name)
+            (dst/'packs'/'16-white.zip').write_bytes(b'private')
+            with patch.object(pack,'ROOT',dst):
+                pack.public_bundle(header,rows)
+            with zipfile.ZipFile(dst/'packs'/'ArchReproBench-public27.zip') as z:
+                names={'README.md','manifest.csv','CREDITS.md'}
+                names.update('judges/'+i+'.md' for i in PUBLIC)
+                names.update(f'packs/{i}-{t}.zip' for i in PUBLIC for t in TRACKS)
+                self.assertEqual(set(z.namelist()),names)
+                report=list(csv.reader(io.StringIO(z.read('manifest.csv').decode())))
+                self.assertEqual(report,[header]+[r for r in rows if r[0] in PUBLIC])
+                self.assertEqual(len(report)-1,54)
+                for i,_,_,name,h,_,jh in report[1:]:
+                    self.assertEqual(digest(z.read('packs/'+name)),h)
+                    self.assertEqual(digest(z.read('judges/'+i+'.md')),jh)
+                self.assertEqual(z.read('CREDITS.md'),encoded("\n".join(credits(r) for r in PUBLIC.values())))
 
     def test_schema(self):
         self.assertEqual(score.evaluate(self.vote),28.75)

@@ -6,22 +6,23 @@
 
 ## 准备题包
 
-在仓库根目录运行。Python 3.10+ 即可。为了固定题集，可先设置环境变量。全量本地环境可指定 `full30`，缺少任何一张实拍时会拒绝启动全量版。不指定时，有齐 90 张使用 full30，否则使用 public10。
+在仓库根目录运行。Python 3.10+ 即可。为了固定题集，可先设置环境变量。全量本地环境可指定 `full30-v2`，缺少任何一张实拍时会拒绝启动全量版。不指定时，有齐 90 张使用 full30-v2，否则使用 public27。
 
 ~~~sh
-export ARCHREPRO_SUITE=public10
-python3 pack.py
+export ARCHREPRO_SUITE=public27
+python3 pack.py --public-zip
 python3 score.py report
 python3 gallery.py
 python3 test_bench.py
 python3 score.py check demo/example.json
 ~~~
 
+- `--public-zip` 额外生成 `packs/ArchReproBench-public27.zip`。整包仅供组织方使用，内含 54 份单题包、27 份裁判提示词、公开版校验清单和署名。即使在本地全量题集上执行，整包也只按公开题目清单选取文件。请勿直接分发本地 `packs/` 目录。
 - `pack.py` 在 `packs/` 写入同号配对 ZIP 并逐份读回，核对照片、白模、裁判提示词和归档摘要。切换题集时按 `manifest.csv` 选包，忽略本地留存的其他 ZIP。
 - `score.py report` 生成当前题集的随机分配表、未填配置、明细和 `summary-题集名.csv`。`gallery.py` 生成可双击打开的 `index.html`。切换题集后重新运行上面命令。两个题集的私有记录隔离。
 - `test_bench.py` 用临时目录验证正常记录、确认失败、重复记录、待复核、证据要求、轨道均分与配对差值。`check` 只核对格式和试算分数。示例粗模的 28.75 分只演示算式。
-- 公开组以 [cases.tsv](cases.tsv) 中 public10 列为准。未随库提供的图片须依据 [CREDITS.md](CREDITS.md) 独立取得使用权限，放入 `inputs/编号/` 并严格匹配 [catalog.json](catalog.json) 的文件名和 SHA-256。作品来源页不一定提供相同分辨率。缺图时可继续跑公开组，不用相似图冒充原图。
-- [white.py](white.py) 为白模制作源文件。首次运行使用现成的白模。重新保存可能改变 Blender 文件字节，重建输入只在独立副本中进行。改变输入、提示词或预算需要新协议版本和新的匿名映射。
+- 公开组以 [cases.tsv](cases.tsv) 中 public27 列为准。未随库提供的图片须依据 [CREDITS.md](CREDITS.md) 独立取得使用权限，放入 `inputs/编号/` 并严格匹配 [catalog.json](catalog.json) 的文件名和 SHA-256。作品来源页不一定提供相同分辨率。缺图时可继续跑公开组，不用相似图冒充原图。
+- [white.py](white.py) 为白模制作源文件。首次运行使用现成的白模。重新保存可能改变 Blender 文件字节，重建输入只在独立副本中进行。更换输入或检查点须更新题集版本，修改评测规则或预算须更新协议，两种情况都须重新生成匿名映射。
 - 复开验证可执行 `blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tools/verify_starters.py`。可选的界面检查需要 Node.js、playwright-core 和本地 Chrome。设置 `CHROME_PATH` 后执行 `node check.cjs`。
 
 ## 冻结配置与独立交付

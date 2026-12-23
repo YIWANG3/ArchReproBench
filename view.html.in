@@ -68,7 +68,7 @@ table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:
 <div id="weights" class="sheet" style="margin:20px 0"></div>
 <h2>试跑进度</h2><p class="note">按建筑等权，各组集齐本题集的全部建筑才显示均分。确认失败计 0 分，未跑或待复核保留为空。白模增益为同一建筑的白模分减从零分，再取平均。</p>
 <div class="results"><table><thead><tr><th>参测代理</th><th>从零进度</th><th>从零均分</th><th>白模进度</th><th>白模均分</th><th>白模增益</th></tr></thead><tbody id="results"></tbody></table></div>
-<p class="note">这里是本地生成的进度快照。<a id="csv" href="summary-public10.csv">导出 CSV</a>　<a href="manifest.csv">题包校验表</a></p>
+<p class="note">这里是本地生成的进度快照。<a id="csv" href="summary-public27.csv">导出 CSV</a>　<a href="manifest.csv">题包校验表</a></p>
 </section>
 </main>
 <footer><span><a href="CASES.md">全部 30 题</a>　·　按图核对署名和许可　·　白模为估算体量</span><div><a href="CREDITS.md">图片来源</a>　<a href="README.md">使用说明</a></div></footer>
@@ -100,7 +100,7 @@ function list(){
 function focusImage(r,j){
  const src=makeImage(r,j),p=r.photos[j];
  $('focus').src=src;$('focus').alt=r.name+' '+titles[j];$('open').href=src;
- $('credit').textContent=p?p.px.join(' × ')+'　'+p.author:'初始体量　·　预览相机和光源未写入白模';
+ $('credit').textContent=p?p.px.join(' × ')+'　'+p.author+' · '+p.license:'初始体量　·　预览相机和光源未写入白模';
  $('source').href=p?p.page:src;$('source').textContent=p?'实拍来源 ↗':'预览原图 ↗';
  many('#options button').forEach((b,k)=>b.setAttribute('aria-pressed',j===k));
 }

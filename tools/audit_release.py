@@ -1,5 +1,6 @@
-"""Audit the exact Git index for the first public snapshot. Requires git and zstd."""
+"""Audit the exact Git index for the public snapshot. Requires git and zstd."""
 import hashlib,json,subprocess,re
+from urllib.parse import unquote,urlsplit
 from pathlib import Path
 
 root=Path(__file__).resolve().parents[1]
@@ -38,12 +39,23 @@ for r in catalog:
         if not p['bundled']:
             blocked.add(p['sha256'])
             continue
-        need(p['page'].startswith('https://commons.wikimedia.org/wiki/File') and p['author'] and p['terms'] and all(p['terms']),p['file'])
+        page=p['page']
+        need(unquote(page).startswith(('https://commons.wikimedia.org/wiki/File:', 'https://www.flickr.com/photos/')),page)
+        need(p['author'].strip() and p['terms'] and p['license'] in {
+            'CC0','Public domain','Attribution','CC BY 2.0','CC BY 3.0','CC BY 3.0 at','CC BY 4.0',
+            'CC BY-SA 1.0','CC BY-SA 2.0','CC BY-SA 3.0','CC BY-SA 4.0'
+        },page)
+        for url in p['terms']:
+            parsed=urlsplit(url)
+            need((parsed.scheme in ('http','https') and parsed.hostname=='creativecommons.org'
+                  and parsed.path.startswith(('/licenses/by/','/licenses/by-sa/','/publicdomain/zero/')))
+                 or (p['license'] in ('Public domain','Attribution') and url==page+'#Licensing'),url)
         name=f"inputs/{i}/"+p['file']
         public[name]=p['sha256']
         allowed.add(name)
         if i=='03':allowed.add('demo/probe-03/'+p['file'])
-need(len(public)==38 and len(blocked)==52,'Reference counts')
+need(len(public)==len(set(public.values()))==81 and len(blocked)==9,'Reference counts')
+need({r['id'] for r in catalog if not all(p['bundled'] for p in r['photos'])}=={'16','17','21'},'Pending rooms')
 need(set(index)==allowed,sorted(set(index)^allowed))
 need(read('demo/probe-03/JUDGE.md')==read('judges/03.md'),'Wrong demo prompt')
 for name in sorted(allowed):
@@ -62,4 +74,4 @@ for name in sorted(allowed):
                 target=(root/name).parent/href.strip('<>').split('#')[0]
                 need(target.resolve().relative_to(root).as_posix() in allowed,(name,href))
     need(not re.search(rb'gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|sk-[a-zA-Z0-9_-]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----',b),name)
-print(f'Index verified: {len(allowed)} paths. 38 attributed references, 52 omitted, 30 starter scenes. No restricted hashes or local home paths detected.')
+print(f'Index verified: {len(allowed)} paths. {len(public)} attributed references, {len(blocked)} omitted, 30 starter scenes. No restricted hashes or local home paths detected.')
