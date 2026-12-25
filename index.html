@@ -273,6 +273,7 @@ th{font-size:13px}
 main>.scroll:not(#case-list) th{white-space:normal;vertical-align:bottom;line-height:1.45}
 main>.scroll:not(#case-list,:has(.rank,.photos)) td:first-child{min-width:7.6em}
 main>.scroll:not(#case-list) td:nth-child(2):not(.num){overflow-wrap:anywhere}
+.barnote{display:none}
 .rank td{padding-right:8px;font-size:14px}
 .rank td:last-child{padding-right:0}
 .rank th{white-space:nowrap!important}
@@ -301,7 +302,7 @@ main>.scroll:not(#case-list) td:nth-child(2):not(.num){overflow-wrap:anywhere}
 <h2 id="top">结论</h2>
 <p><b>GPT-6.3 Astra 排第一</b>，27 题里有 22 题最好。Claude Opus 5.6 第二，Gemini Neon Extra 输掉了全部对决。</p>
 <div class="scroll"><table class="rank"><thead><tr><th>名次</th><th>模型</th><th class="num">得分率</th><th class="chart"></th><th class="num ci">95% 区间</th><th class="num">胜场</th><th class="num">最好的题</th></tr></thead><tbody><tr><td>1</td><td><span class="big">GPT-6.3 Astra</span></td><td class="num"><span class="big">90.6%</span></td><td class="chart"><div class="bar"><i style="width:90.62%"></i><s style="left:84.38%;width:11.46%"></s></div></td><td class="num ci">84.4 到 95.8</td><td class="num">49 / 54</td><td class="num">22 / 27</td></tr><tr><td>2</td><td><span class="big">Claude Opus 5.6</span></td><td class="num"><span class="big">58.7%</span></td><td class="chart"><div class="bar"><i style="width:58.68%"></i><s style="left:53.12%;width:12.16%"></s></div></td><td class="num ci">53.1 到 65.3</td><td class="num">32 / 54</td><td class="num">5 / 27</td></tr><tr><td>3</td><td><span class="big">Gemini Neon Extra</span></td><td class="num"><span class="big">0.7%</span></td><td class="chart"><div class="bar"><i style="width:0.69%"></i><s style="left:0.00%;width:2.08%"></s></div></td><td class="num ci">0.0 到 2.1</td><td class="num">0 / 54</td><td class="num">0 / 27</td></tr></tbody></table></div>
-<p class="note">得分率是两两对决中拿到的票数比例，横条上的细线是 95% 区间。</p>
+<p class="note">得分率是两两对决中拿到的票数比例。<span class="barnote">横条上的细线是 95% 区间。</span></p>
 <p class="spaced"><b>缩小看，好的几张已经很像照片。</b>构图和比例大多能对上。</p>
 <div class="four opening" style="--ratio:640/394"><a class="thumb" data-top="20-target" href="#view-20" aria-label="埃克塞特图书馆 · 实拍，打开四图对比"><img width="640" height="394" decoding="async" src="img/top-20-target.webp" alt="埃克塞特图书馆 · 实拍"><span>实拍<small>Gunnar Klack</small></span></a><a class="thumb" data-top="20-Codex" href="#view-20" aria-label="埃克塞特图书馆 · GPT 主图，打开四图对比"><img width="640" height="394" decoding="async" src="img/top-20-Codex.webp" alt="埃克塞特图书馆 · GPT 主图"><span>GPT</span></a><a class="thumb" data-top="20-Claude" href="#view-20" aria-label="埃克塞特图书馆 · Claude 主图，打开四图对比"><img width="640" height="394" decoding="async" src="img/top-20-Claude.webp" alt="埃克塞特图书馆 · Claude 主图"><span>Claude</span></a><a class="thumb" data-top="20-Gemini" href="#view-20" aria-label="埃克塞特图书馆 · Gemini 主图，打开四图对比"><img width="640" height="394" decoding="async" src="img/top-20-Gemini.webp" alt="埃克塞特图书馆 · Gemini 主图"><span>Gemini</span></a></div>
 <p class="spaced"><b>放大看，差别就出来了。</b>材质太均匀，光影缺少层次，看不清的地方靠猜。比如这根柱子，实拍的柱头残缺粗糙，AI 做的更完整、更整齐。</p>
