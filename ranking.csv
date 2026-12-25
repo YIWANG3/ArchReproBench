@@ -1,0 +1,10 @@
+﻿status,scope,metric,model,value,lower,upper,point_rate,third_party_only,won,drawn,lost,unsolved
+"three judges at xhigh, Codex and Gemini models changed",overview,building_macro_pct,Codex,90.625,84.375,95.83333,90.625,85.41667,49,0,5,0
+"three judges at xhigh, Codex and Gemini models changed",overview,building_macro_pct,Claude,58.68056,53.11632,65.27778,58.68056,64.58333,32,0,22,0
+"three judges at xhigh, Codex and Gemini models changed",overview,building_macro_pct,Gemini,0.69444,0.0,2.08333,0.69444,0.0,0,0,54,0
+"three judges at xhigh, Codex and Gemini models changed",scratch,Elo,Codex,1000.0,1000.0,1000.0,95.09804,,32,0,2,752
+"three judges at xhigh, Codex and Gemini models changed",scratch,Elo,Claude,610.69527,346.23778,759.05576,53.92157,,19,0,15,752
+"three judges at xhigh, Codex and Gemini models changed",scratch,Elo,Gemini,-87.05638,-265.72787,165.30961,0.98039,,0,0,34,752
+"three judges at xhigh, Codex and Gemini models changed",white,Elo,Claude,,,,68.33333,,13,0,7,2000
+"three judges at xhigh, Codex and Gemini models changed",white,Elo,Codex,,,,81.66667,,17,0,3,2000
+"three judges at xhigh, Codex and Gemini models changed",white,Elo,Gemini,,,,0.0,,0,0,20,2000
