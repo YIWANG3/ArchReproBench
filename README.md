@@ -2,13 +2,33 @@
 
 **How accurately can an AI agent reconstruct a real building in 3D from three photographs?** Each agent tackles the same view twice, once from an empty scene and once with an editable massing model. The deliverable is a self-contained Blender scene that can be rendered from nearby viewpoints.
 
+**Results: [English](https://yiwang3.github.io/ArchReproBench/en.html) · [中文](https://yiwang3.github.io/ArchReproBench/)**
+
 [设计文档 / Design](DESIGN.md) · [24 座建筑 / Cases](CASES.md) · [运行手册 / Runbook](RUNBOOK.md) · [图片来源 / Credits](CREDITS.md)
 
 | Main reference · Salk Institute | Editable starter | Independent clay render |
 |:---:|:---:|:---:|
 | ![Salk Institute courtyard](inputs/03/target.jpg) | ![Massing model](previews/03.jpg) | ![Diagnostic re-render](demo/probe-03/clay.png) |
 
-The [photograph by Travis Zhang (Qi Zhang)](https://commons.wikimedia.org/wiki/File:Salk_Institute_courtyard_looking_west_to_the_Pacific.jpg) is provided under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The other images show a pipeline fixture. No contender has been scored.
+The [photograph by Travis Zhang (Qi Zhang)](https://commons.wikimedia.org/wiki/File:Salk_Institute_courtyard_looking_west_to_the_Pacific.jpg) is provided under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The other two images show the starter mesh and a pipeline test, not a contender's work.
+
+## Results · December 2026
+
+Three agents rebuilt 27 views of 24 buildings in Blender, with 30 minutes per view and no internet access. Three AI judges compared the anonymous renders in pairs.
+
+| Rank | Model | Vote share | 95% interval | Duels won | Best of the three |
+|---:|---|---:|---:|---:|---:|
+| 1 | GPT-6.3 Astra | 90.6% | 84.4 to 95.8 | 49 / 54 | 22 / 27 |
+| 2 | Claude Opus 5.6 | 58.7% | 53.1 to 65.3 | 32 / 54 | 5 / 27 |
+| 3 | Gemini Neon Extra | 0.7% | 0.0 to 2.1 | 0 / 54 | 0 / 27 |
+
+**[Open the results page](https://yiwang3.github.io/ArchReproBench/en.html)** to zoom into every photograph and render side by side and read each judge's reasons. It also covers where the project started: recreating shots from Alex Roman's CG film [The Third & The Seventh](https://vimeo.com/7809605), what still falls short, and the ideas in the film that go beyond rendering.
+
+Please read the ranking with these limits in mind:
+
+- **The judges are the contestants.** The same three models cast the votes, without seeing who made what. Counting only the judge from the third vendor in each duel gives the same order.
+- **One attempt per view, on one track.** 17 views started from an empty scene and 10 from a starter mesh. The paired two-track design described below has not been run in full.
+- **Some judges were replaced along the way**, after interim results had been seen. The results page lists every change.
 
 ## What is available
 
@@ -23,7 +43,7 @@ The repository includes all **24 starter meshes**, task briefs, inspection point
 
 **Implemented in 0.1** · Paired inputs, independent Cycles re-rendering, anonymous seven-image packets, six-dimension evidence scoring and paired score differences. The scorer accepts externally obtained multimodal judge responses.
 
-**Proposed in 0.2** · Separate Elo leaderboards for each track, three independent pairwise judges, position checks and building-level uncertainty intervals. [Read the proposal](DESIGN.md). There are no published rankings.
+**Proposed in 0.2** · Separate Elo leaderboards for each track, three independent pairwise judges, position checks and building-level uncertainty intervals. [Read the proposal](DESIGN.md). The results above use pairwise judging and position checks, and report vote share instead of Elo.
 
 ## Quick start
 
@@ -39,6 +59,8 @@ python3 test_bench.py
 Open `index.html` locally. A fresh clone builds the 22-case public pilot. The optional `--public-zip` flag also writes `packs/ArchReproBench-public22-v1.zip` with 44 task archives, 22 organizer prompts, credits and SHA-256 checksums. Give each participant only their assigned task ZIP. Blender 5.2.2 is needed only for editing and re-rendering scenes. The [sample review](demo/probe-03/JUDGE.md) and [example response](demo/example.json) demonstrate the format. Check the example without recording a result with `python3 score.py check demo/example.json`.
 
 ## 中文概览
+
+**评测结果**：GPT-6.3 Astra 得分率 90.6%，排第一。Claude Opus 5.6 为 58.7%，Gemini Neon Extra 为 0.7%。共 24 座建筑、27 个机位，每题限时 30 分钟，由三位 AI 评委匿名两两比较。评委就是参赛模型本身，每题只生成一次、只跑一条赛道，所以总排名比单题胜负更可信。[打开结果页](https://yiwang3.github.io/ArchReproBench/)可以逐题放大对比实拍和三家的渲染，也能看到评委的理由。页面还写了这个项目的起因：复刻 Alex Roman 的 CG 短片[《The Third & The Seventh》](https://vimeo.com/7809605)，哪些地方反复调也没做到，以及原片里渲染之外的想法。
 
 每座建筑只复刻 `target.jpg` 的全幅构图和光影。`ref1.jpg` 和 `ref2.jpg` 用于核对被遮挡的结构、完成面和材料。任务书逐图标明观察位置。每题分为从零建模和提供白模两条赛道。两份题包仅相差一份 `starter.blend`。参测代理只接触分配到的题包，裁判只看实拍、组织方复渲和对应的检查要求。
 
@@ -61,4 +83,8 @@ Open `index.html` locally. A fresh clone builds the 22-case public pilot. The op
 
 ## Attribution and scope
 
-Each photograph retains its own terms in [CREDITS.md](CREDITS.md). The reference images in the demo repeat case 03. Starter meshes approximate visible masses and are not surveyed or official building models. The project takes methodological inspiration from [AA-3D](https://artificialanalysis.ai/methodology/aa-3d) and is independently developed.
+Each photograph in this repository retains its own terms in [CREDITS.md](CREDITS.md).
+
+The published results used their own photo selection. The redistribution licence of 16 of its 27 main photographs, and of 11 supporting ones, has not been verified. Those photographs appear only on the [results page](https://yiwang3.github.io/ArchReproBench/), at most 1600 pixels wide and marked as unverified. The page also shows a few frames from The Third & The Seventh, copyright Alex Roman, for commentary. If you hold the rights to one and want it credited differently or removed, please [open an issue](https://github.com/YIWANG3/ArchReproBench/issues).
+
+The reference images in the demo repeat case 03. Starter meshes approximate visible masses and are not surveyed or official building models. The project takes methodological inspiration from [AA-3D](https://artificialanalysis.ai/methodology/aa-3d) and is independently developed.
