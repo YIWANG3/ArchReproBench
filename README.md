@@ -1,6 +1,6 @@
 # ArchReproBench
 
-**How accurately can an AI agent reconstruct a real building in 3D from three photographs?** Each agent tackles the same view twice, once from an empty scene and once with an editable massing model. The deliverable is a self-contained Blender scene that can be rendered from nearby viewpoints.
+**How good are LLMs at 3D?** ArchReproBench tests this by having AI agents rebuild real buildings in Blender, each from three photographs. Each agent tackles the same view twice, once from an empty scene and once with an editable massing model. The deliverable is a self-contained Blender scene that can be rendered from nearby viewpoints.
 
 **Results: [English](https://yiwang3.github.io/ArchReproBench/en.html) · [中文](https://yiwang3.github.io/ArchReproBench/)**
 
@@ -59,6 +59,8 @@ python3 test_bench.py
 Open `index.html` locally. A fresh clone builds the 22-case public pilot. The optional `--public-zip` flag also writes `packs/ArchReproBench-public22-v1.zip` with 44 task archives, 22 organizer prompts, credits and SHA-256 checksums. Give each participant only their assigned task ZIP. Blender 5.2.2 is needed only for editing and re-rendering scenes. The [sample review](demo/probe-03/JUDGE.md) and [example response](demo/example.json) demonstrate the format. Check the example without recording a result with `python3 score.py check demo/example.json`.
 
 ## 中文概览
+
+**大模型的 3D 能力到哪一步了？** ArchReproBench 给模型三张实拍照片，让它在 Blender 里重建真实建筑。
 
 **评测结果**：GPT-6.3 Astra 得分率 90.6%，排第一。Claude Opus 5.6 为 58.7%，Gemini Neon Extra 为 0.7%。共 24 座建筑、27 个机位，每题限时 30 分钟，由三位 AI 评委匿名两两比较。评委就是参赛模型本身，每题只生成一次、只跑一条赛道，所以总排名比单题胜负更可信。[打开结果页](https://yiwang3.github.io/ArchReproBench/)可以逐题放大对比实拍和三家的渲染，也能看到评委的理由。页面还写了这个项目的起因：复刻 Alex Roman 的 CG 短片[《The Third & The Seventh》](https://vimeo.com/7809605)，哪些地方反复调也没做到，以及原片里渲染之外的想法。
 
