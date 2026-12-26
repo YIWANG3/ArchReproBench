@@ -3,9 +3,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; frame-src https://player.vimeo.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
-<title>AI 复刻真实建筑，还差多少</title>
+<title>大模型的 3D 能力到哪一步了？让三个模型重建 24 座真实建筑</title>
 <meta name="description" content="三个 AI 模型照着照片重建 24 座真实建筑。缩小看已经很像，放大看材质、光影和细节都还有差距。">
-<meta property="og:type" content="website"><meta property="og:title" content="AI 复刻真实建筑，还差多少"><meta property="og:description" content="三个 AI 模型照着照片重建 24 座真实建筑。缩小看已经很像，放大看材质、光影和细节都还有差距。">
+<meta property="og:type" content="website"><meta property="og:title" content="大模型的 3D 能力到哪一步了？让三个模型重建 24 座真实建筑"><meta property="og:description" content="三个 AI 模型照着照片重建 24 座真实建筑。缩小看已经很像，放大看材质、光影和细节都还有差距。">
 <meta property="og:url" content="https://yiwang3.github.io/ArchReproBench/"><meta property="og:image" content="https://yiwang3.github.io/ArchReproBench/card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://yiwang3.github.io/ArchReproBench/"><link rel="alternate" hreflang="zh-CN" href="https://yiwang3.github.io/ArchReproBench/"><link rel="alternate" hreflang="en" href="https://yiwang3.github.io/ArchReproBench/en.html"><link rel="icon" href="data:,">
@@ -296,8 +296,8 @@ main>.scroll:not(#case-list) td:nth-child(2):not(.num){overflow-wrap:anywhere}
 <body>
 <div class="page"><nav class="toc" aria-label="目录"><a href="#top">结论</a><a href="#why">起因</a><a href="#film">和原片的差距</a><a href="#bridge">从原片到实拍</a><a href="#results">详细结果</a><a href="#gap">和实拍的差距</a><a href="#ideas">原片里我想不到的</a><a href="#cases">逐题结果</a><a href="#reliability">结果有多可靠</a><a href="#limits">已知问题</a><a href="#method">评测方法</a><a href="#photos">照片来源</a><a href="#files">数据</a></nav>
 <main>
-<h1>AI 复刻真实建筑，还差多少</h1>
-<p>ArchReproBench 让三个 AI 模型照着照片，在 Blender 里重建真实建筑。共&nbsp;24&nbsp;座建筑、27 个机位，一个机位一题，每题限时 30 分钟，由三位 AI 评委匿名两两比较。</p>
+<h1>大模型的 3D 能力到哪一步了？让三个模型重建 24 座真实建筑</h1>
+<p>ArchReproBench 测的是大模型的 3D 能力。三个模型照着照片，在 Blender 里重建真实建筑。共&nbsp;24&nbsp;座建筑、27 个机位，一个机位一题，每题限时 30 分钟，由三位 AI 评委匿名两两比较。</p>
 <p class="date">2026 年 12 月 25 日　<a href="#cases">27 组对比 ↓</a>　<a href="en.html" lang="en" hreflang="en">English</a></p>
 <h2 id="top">结论</h2>
 <p><b>GPT-6.3 Astra 排第一</b>，27 题里有 22 题最好。Claude Opus 5.6 第二，Gemini Neon Extra 输掉了全部对决。</p>
@@ -315,7 +315,7 @@ main>.scroll:not(#case-list) td:nth-child(2):not(.num){overflow-wrap:anywhere}
 <ul>
 <li><b>旧金山苏特罗浴场。</b>1966 年毁于火灾。<a href="https://x.com/sharifshameem/status/2131470229683548483" rel="noopener">Sharif Shameem 介绍</a>，模型找来历史图纸和几百张老照片，在 Blender 里重建了它。</li>
 <li><b>伦敦水晶宫。</b>1936 年烧毁。OpenAI 的 <a href="https://x.com/Dimillian/status/2131468152685121921" rel="noopener">Thomas Ricouard</a> 用它展示新模型，说这是自己见过的模型做得最惊艳的 Blender 场景之一。</li>
-<li><b>圆明园。</b><a href="https://www.uisdc.com/astra-rendering-marathon" rel="noopener">数字生命卡兹克</a>让它复原 1860 年被焚毁前的样子，和另外两个项目一起跑了将近 24 小时。</li>
+<li><b>圆明园。</b>1860 年被焚毁。<a href="https://x.com/Khazix0918/status/2132275712455540912" rel="noopener">数字生命卡兹克</a>说，模型花了 24 小时，参考 300 多份史料，试着复原了它。</li>
 </ul>
 <p>OpenAI 也说，<a href="https://community.openai.com/t/gpt-6-3-astra-for-developers-four-demos-with-romain-huet/1442266" rel="noopener">发布视频里的 3D 模型</a>是它在 Blender 里做的。</p>
 <p>别人晒出来的这么惊艳，我自己做却差这么多。不过，那些都是作者挑出来展示的作品，各自的条件不同。浴场、水晶宫和圆明园又都已经毁掉，做得准不准很难核对。</p>
@@ -396,7 +396,7 @@ main>.scroll:not(#case-list) td:nth-child(2):not(.num){overflow-wrap:anywhere}
 <div class="film"><button type="button" class="clip" data-clip="581,590" aria-label="播放原片片段：室内的云"><img width="448" height="252" loading="lazy" decoding="async" src="img/still-144.webp" alt="原片画面：室内的云"><span>播放 9:41 到 9:50</span></button><div><h3>室内的云</h3><p>人、枯树和云排在同一条竖线上，光从背后照过来，这一镜停了八秒多。前面刚拍过张开的屋顶和分叉的树枝。观众先接受了建筑会动，才接受室内有云。</p></div></div>
 <div class="film"><button type="button" class="clip" data-clip="595,623" aria-label="播放原片片段：悬着的水"><img width="448" height="252" loading="lazy" decoding="async" src="img/still-150.webp" alt="原片画面：悬着的水"><span>播放 9:55 到 10:23</span></button><div><h3>悬着的水</h3><p>先只让一点晃动的光落在网格上，再给出窗前的透明水球，然后退到中庭，让一个人站在下面抬头看。先有光，再有水，再有人，水球的大小和位置才让人信服。</p></div></div>
 <div class="film"><button type="button" class="clip" data-clip="660,704" aria-label="播放原片片段：炸开的纸"><img width="448" height="252" loading="lazy" decoding="async" src="img/still-160.webp" alt="原片画面：炸开的纸"><span>播放 11:00 到 11:44</span></button><div><h3>炸开的纸</h3><p>先是几本书浮在半空，然后画面空了一会儿。上方突然变亮，纸涌出来，音乐的重音也落在这一下。因为先空过，炸开才有力量。</p></div></div>
-<div class="film"><button type="button" class="clip" data-clip="396,434" aria-label="播放原片片段：什么时候用延时"><img width="448" height="252" loading="lazy" decoding="async" src="img/still-110.webp" alt="原片画面：什么时候用延时"><span>播放 6:36 到 7:14</span></button><div><h3>什么时候用延时</h3><p>屋子中间的三脚架一直立着，窗影、天光和沙发上的红布在几秒里换了几轮。后来切到长廊，一道阳光沿着地面扫过来，又退回去。不动的东西越多，时间走得越明显。</p></div></div>
+<div class="film"><button type="button" class="clip" data-clip="396,434" aria-label="播放原片片段：什么时候用延时"><img width="448" height="252" loading="lazy" decoding="async" src="img/still-time.webp" alt="原片画面：什么时候用延时"><span>播放 6:36 到 7:14</span></button><div><h3>什么时候用延时</h3><p>屋子中间的三脚架一直立着，窗影、天光和沙发上的红布在几秒里换了几轮。后来切到长廊，一道阳光沿着地面扫过来，又退回去。不动的东西越多，时间走得越明显。</p></div></div>
 <div class="film"><button type="button" class="clip" data-clip="716,727" aria-label="播放原片片段：把建筑拍成电影"><img width="448" height="252" loading="lazy" decoding="async" src="img/still-177.webp" alt="原片画面：把建筑拍成电影"><span>播放 11:56 到 12:07</span></button><div><h3>把建筑拍成电影</h3><p>很多时候我们只能想到给建筑拍宣传片。这部片子里一直有相机和拍照的人，我们跟着他看，镜头就有了先后。最后一镜，相机、建筑和倒影落在同一条中轴上。</p></div></div>
 <h3>音乐</h3>
 <p>音乐也非常出彩。配乐改编自 Michael Nyman 的 The Departure 和圣桑的《动物狂欢节》，编曲、混音和声音设计都是他自己做的。</p>
